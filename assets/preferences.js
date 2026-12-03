@@ -4,7 +4,19 @@
   const root=document.documentElement;
   // The cover has a permanent scroll position, including on returns from a deep link.
   root.classList.add("cover-layout");
-  if(!location.hash || location.hash==="#home")root.classList.add("cover-shown");
+  if(!location.hash || location.hash==="#home"){
+    root.classList.add("cover-shown");
+    const navigation=performance.getEntriesByType("navigation")[0];
+    if(navigation?.type!=="back_forward" && "scrollRestoration" in history){
+      // Start the cover at the top before the browser can restore a saved reading position.
+      const previous=history.scrollRestoration;
+      history.scrollRestoration="manual";
+      window.scrollTo({top:0,behavior:"instant"});
+      window.addEventListener("pageshow",()=>{
+        requestAnimationFrame(()=>{history.scrollRestoration=previous;});
+      },{once:true});
+    }
+  }
   const keys={lang:"yuchen.site.lang",theme:"yuchen.site.theme"};
   const values={lang:["zh","en"],theme:["dark","light"]};
   function read(key){
