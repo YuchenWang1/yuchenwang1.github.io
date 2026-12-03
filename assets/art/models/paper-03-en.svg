@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="still" width="320" height="156" viewBox="0 0 320 156" lang="en" role="img" aria-labelledby="description">
+  <desc id="description">Bridge inspection word embeddings are combined with sentence structure. A bidirectional sequence model and a conditional random field extract information from the report.</desc>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M26 25h72v19h-72z" stroke="#cfdee3" stroke-width="2.1" fill="none"/><path d="M40.4 26v17 M54.8 26v17 M69.2 26v17 M83.6 26v17" stroke="#93aeb8" stroke-width="1" fill="none"/>
+    <path d="M26 49h72" stroke="#93aeb8" stroke-width="1" fill="none"/>
+    <text x="62" y="19" text-anchor="middle" font-family="system-ui,PingFang SC,Microsoft YaHei,sans-serif" font-size="15" font-weight="550" fill="#93aeb8" style="font-size:11.8px">Word embeddings</text>
+    <path d="M24 110v10h74v-10M29 108v-7m23 7v-7m22 7v-7m19 7v-7" stroke="#93aeb8" stroke-width="1" fill="none"/>
+    <path d="M27 96v7h27v-7m17 0v7h23v-7m-54 8v7h43v-7" stroke="#cfdee3" stroke-width="2.1" fill="none"/>
+    <path d="M24 128h74" stroke="#93aeb8" stroke-width="1" fill="none"/>
+    <text x="61" y="145" text-anchor="middle" font-family="system-ui,PingFang SC,Microsoft YaHei,sans-serif" font-size="15" font-weight="550" fill="#93aeb8" style="font-size:11.7px">Sentence structure</text>
+    <path d="M104 35h14l20 35h14m-48 41h14l20-33h14" stroke="#cfdee3" stroke-width="2.1" fill="none"/>
+    <path d="M154 73h12m-5-4 5 4-5 4" stroke="#cfdee3" stroke-width="2.1" fill="none"/>
+    <path d="M173 58h56v17h-56z" stroke="#cfdee3" stroke-width="2.1" fill="none"/><path d="M184.2 59v15 M195.4 59v15 M206.6 59v15 M217.8 59v15" stroke="#93aeb8" stroke-width="1" fill="none"/>
+    <path d="M180 79h56v17h-56z" stroke="#cfdee3" stroke-width="2.1" fill="none"/><path d="M191.2 80v15 M202.4 80v15 M213.6 80v15 M224.8 80v15" stroke="#93aeb8" stroke-width="1" fill="none"/>
+    <path d="M172 54h61m-57 46h60" stroke="#93aeb8" stroke-width="1" fill="none"/>
+    <path d="M239 77h13m-5-4 5 4-5 4" stroke="#93aeb8" stroke-width="1" fill="none"/>
+    <path d="M258 51h32l11 11v46h-43z" stroke="#cfdee3" stroke-width="2.1" fill="none"/>
+    <path d="M289 52v12h12M266 73h26m-26 12h25m-25 11h16" stroke="#93aeb8" stroke-width="1" fill="none"/>
+    <path d="M263 70v7m0 6v7m0 3v7" stroke="#cfdee3" stroke-width="1.9" fill="none"/>
+  <text x="225" y="127" text-anchor="middle" font-family="system-ui,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" font-weight="550" fill="#c4d5dd" style="font-size:13px">Feature fusion</text>
+  </g>
+<!-- Local motion: begin -->
+<style>
+.ink-trace,.ink-gleam{opacity:0}
+svg:target .ink-trace,svg:target .ink-gleam{display:none}
+@media (prefers-reduced-motion:no-preference){
+  .ink-trace,.ink-gleam{animation-duration:var(--ink-cycle);animation-iteration-count:infinite}
+  .ink-trace{animation-name:ink-pass;animation-timing-function:linear;stroke-dasharray:26 118}
+  .ink-gleam{animation-name:ink-light;animation-timing-function:ease-in-out}
+}
+@keyframes ink-pass{
+  0%{stroke-dashoffset:27;opacity:0}
+  7%{opacity:.75}
+  23%{opacity:.95}
+  41%{opacity:.68}
+  51%,100%{stroke-dashoffset:-103;opacity:0}
+}
+@keyframes ink-light{
+  0%,46%,100%{opacity:0}
+  13%{opacity:.52}
+  24%{opacity:.77}
+  35%{opacity:.46}
+}
+</style>
+<g aria-hidden="true" fill="none" stroke="#deecf0" stroke-width="3.55" stroke-linecap="round" stroke-linejoin="round" style="--ink-cycle:5.5s">
+  <path class="ink-trace" d="M26 49h72" pathLength="100" style="animation-delay:-5.50s"/>
+  <path class="ink-trace" d="M24 128h74" pathLength="100" style="animation-delay:-5.30s"/>
+  <path class="ink-trace" d="M104 35h14l20 35h14" pathLength="100" style="animation-delay:-4.75s"/>
+  <path class="ink-trace" d="M104 111h14l20-33h14" pathLength="100" style="animation-delay:-4.63s"/>
+  <path class="ink-gleam" d="M173 58h56v17h-56z" pathLength="100" style="animation-delay:-3.55s"/>
+  <path class="ink-gleam" d="M180 79h56v17h-56z" pathLength="100" style="animation-delay:-3.32s"/>
+  <path class="ink-trace" d="M239 77h13" pathLength="100" style="animation-delay:-2.65s"/>
+</g>
+<!-- Local motion: end --></svg>

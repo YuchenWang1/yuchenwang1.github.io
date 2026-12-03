@@ -1,0 +1,56 @@
+<svg id="still" xmlns="http://www.w3.org/2000/svg" width="320" height="156" viewBox="0 0 320 156" lang="zh-CN" role="img" aria-labelledby="description">
+  <desc id="description">桥检编码经领域与任务迁移，对“主梁2处裂缝”识别构件、病害数量和病害。</desc>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 62 50 45h66l-30 17z" stroke="#cfdee3" stroke-width="2.1" fill="none" />
+    <path d="M20 62v9h67l29-17v-9" stroke="#93aeb8" stroke-width="1" fill="none" />
+    <path d="M20 77 50 60m44 12 23-13v10L87 86H20v-9h66l8-5" stroke="#cfdee3" stroke-width="1.85" fill="none" />
+    <path d="M20 93 45 80m54 4 18-10v10l-30 18H20v-9h66l13-9" stroke="#cfdee3" stroke-width="1.85" fill="none" />
+    <path d="M20 108 42 96m57 4 18-11v10l-30 18H20v-9h66l13-8" stroke="#cfdee3" stroke-width="1.85" fill="none" />
+    <path d="M38 60 62 48m0 11 18-9m-27 58 7-4" stroke="#93aeb8" stroke-width="1" fill="none" />
+    <path d="M114 77h28q10 0 15-8l13-23h20m-5-4 5 4-5 4m-45 27h45m-5-4 5 4-5 4m-43-4q9 0 13 8l14 23h22m-5-4 5 4-5 4" stroke="#cfdee3" stroke-width="1.8" fill="none" />
+    <text x="215" y="48" text-anchor="middle" font-family="system-ui,PingFang SC,Microsoft YaHei,sans-serif" font-size="17" font-weight="550" fill="#cfdee3">主梁</text>
+    <path d="M195 51v5h41v-5" stroke="#cfdee3" stroke-width="1.65" fill="none" />
+    <path d="M239 45h11" stroke="#93aeb8" stroke-width="1" fill="none" />
+    <text x="274" y="50" text-anchor="middle" font-family="system-ui,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" font-weight="550" fill="#93aeb8">构件</text>
+    <text x="215" y="81" text-anchor="middle" font-family="system-ui,PingFang SC,Microsoft YaHei,sans-serif" font-size="17" font-weight="550" fill="#cfdee3">2处</text>
+    <path d="M195 84v5h41v-5" stroke="#cfdee3" stroke-width="1.65" fill="none" />
+    <path d="M239 78h11" stroke="#93aeb8" stroke-width="1" fill="none" />
+    <text x="274" y="83" text-anchor="middle" font-family="system-ui,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" font-weight="550" fill="#93aeb8">数量</text>
+    <text x="215" y="114" text-anchor="middle" font-family="system-ui,PingFang SC,Microsoft YaHei,sans-serif" font-size="17" font-weight="550" fill="#cfdee3">裂缝</text>
+    <path d="M195 117v5h41v-5" stroke="#cfdee3" stroke-width="1.65" fill="none" />
+    <path d="M239 111h11" stroke="#93aeb8" stroke-width="1" fill="none" />
+    <text x="274" y="116" text-anchor="middle" font-family="system-ui,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" font-weight="550" fill="#93aeb8">病害</text>
+  </g>
+<!-- Local motion: begin -->
+<style>
+.ink-trace,.ink-gleam{opacity:0}
+svg:target .ink-trace,svg:target .ink-gleam{display:none}
+@media (prefers-reduced-motion:no-preference){
+  .ink-trace,.ink-gleam{animation-duration:var(--ink-cycle);animation-iteration-count:infinite}
+  .ink-trace{animation-name:ink-pass;animation-timing-function:linear;stroke-dasharray:26 118}
+  .ink-gleam{animation-name:ink-light;animation-timing-function:ease-in-out}
+}
+@keyframes ink-pass{
+  0%{stroke-dashoffset:27;opacity:0}
+  7%{opacity:.75}
+  23%{opacity:.95}
+  41%{opacity:.68}
+  51%,100%{stroke-dashoffset:-103;opacity:0}
+}
+@keyframes ink-light{
+  0%,46%,100%{opacity:0}
+  13%{opacity:.52}
+  24%{opacity:.77}
+  35%{opacity:.46}
+}
+</style>
+<g aria-hidden="true" fill="none" stroke="#deecf0" stroke-width="3.55" stroke-linecap="round" stroke-linejoin="round" style="--ink-cycle:5.5s">
+  <path class="ink-gleam" d="M20 62 50 45h66l-30 17z" pathLength="100" style="animation-delay:-5.50s"/>
+  <path class="ink-trace" d="M114 77h28q10 0 15-8l13-23h20" pathLength="100" style="animation-delay:-4.78s"/>
+  <path class="ink-trace" d="M140 77h45" pathLength="100" style="animation-delay:-4.30s"/>
+  <path class="ink-trace" d="M137 77q9 0 13 8l14 23h22" pathLength="100" style="animation-delay:-4.07s"/>
+  <path class="ink-gleam" d="M195 51v5h41v-5" pathLength="100" style="animation-delay:-3.54s"/>
+  <path class="ink-gleam" d="M195 84v5h41v-5" pathLength="100" style="animation-delay:-3.17s"/>
+  <path class="ink-gleam" d="M195 117v5h41v-5" pathLength="100" style="animation-delay:-2.93s"/>
+</g>
+<!-- Local motion: end --></svg>

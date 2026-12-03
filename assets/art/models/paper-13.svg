@@ -1,0 +1,57 @@
+<svg id="still" xmlns="http://www.w3.org/2000/svg" width="320" height="156" viewBox="0 0 320 156" lang="zh-CN" role="img" aria-labelledby="description">
+  <desc id="description">领域与任务两阶段迁移得到桥检编码，再以双向序列和条件随机场抽取实体。</desc>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 51 22 46h37l10 10v47H18z" stroke="#cfdee3" stroke-width="2.1" fill="none" />
+    <path d="M58 47v11h11" stroke="#93aeb8" stroke-width="1" fill="none" />
+    <path d="M25 67h32m-32 8h25m-25 8h30m-30 8h17" stroke="#93aeb8" stroke-width="1" fill="none" />
+    <text x="44" y="125" text-anchor="middle" font-family="system-ui,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" font-weight="550" fill="#cfdee3">领域迁移</text>
+    <path d="M75 77h17m-5-4 5 4-5 4" stroke="#cfdee3" stroke-width="2.1" fill="none" />
+    <path d="M99 51 103 46h36l10 10v47H99z" stroke="#cfdee3" stroke-width="2.1" fill="none" />
+    <path d="M138 47v11h11" stroke="#93aeb8" stroke-width="1" fill="none" />
+    <path d="M106 66h29m-29 9h10m5 0h17m-32 10h12m6 0h13" stroke="#93aeb8" stroke-width="1" fill="none" />
+    <path d="M119 70h21v9h-21zm2 12h18v8h-18z" stroke="#cfdee3" stroke-width="1.65" fill="none" />
+    <text x="124" y="125" text-anchor="middle" font-family="system-ui,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" font-weight="550" fill="#cfdee3">任务迁移</text>
+    <path d="M154 77h24m-5-4 5 4-5 4" stroke="#cfdee3" stroke-width="2.1" fill="none" />
+    <path d="M184 47h113m-7-5 7 5-7 5m7 54H184m7-5-7 5 7 5" stroke="#cfdee3" stroke-width="2.1" fill="none" />
+    <path d="M194 63v-7m42 7v-7m42 7v-7m-84 35v7m42-7v7m42-7v7" stroke="#93aeb8" stroke-width="1" fill="none" />
+    <path d="M184 66h28v21h-28z" stroke="#cfdee3" stroke-width="1.85" fill="none" />
+    <path d="M190 71h16m-16 5h9" stroke="#93aeb8" stroke-width="1" fill="none" />
+    <path d="M226 66h28v21h-28z" stroke="#cfdee3" stroke-width="1.85" fill="none" />
+    <path d="M232 71h16m-16 5h9" stroke="#93aeb8" stroke-width="1" fill="none" />
+    <path d="M268 66h28v21h-28z" stroke="#cfdee3" stroke-width="1.85" fill="none" />
+    <path d="M274 71h16m-16 5h9" stroke="#93aeb8" stroke-width="1" fill="none" />
+    <path d="M212 76h14m28 0h14" stroke="#93aeb8" stroke-width="1" fill="none" />
+  <text x="239" y="135" text-anchor="middle" font-family="system-ui,PingFang SC,Microsoft YaHei,sans-serif" font-size="14" font-weight="550" fill="#c4d5dd">序列标注</text>
+  </g>
+<!-- Local motion: begin -->
+<style>
+.ink-trace,.ink-gleam{opacity:0}
+svg:target .ink-trace,svg:target .ink-gleam{display:none}
+@media (prefers-reduced-motion:no-preference){
+  .ink-trace,.ink-gleam{animation-duration:var(--ink-cycle);animation-iteration-count:infinite}
+  .ink-trace{animation-name:ink-pass;animation-timing-function:linear;stroke-dasharray:26 118}
+  .ink-gleam{animation-name:ink-light;animation-timing-function:ease-in-out}
+}
+@keyframes ink-pass{
+  0%{stroke-dashoffset:27;opacity:0}
+  7%{opacity:.75}
+  23%{opacity:.95}
+  41%{opacity:.68}
+  51%,100%{stroke-dashoffset:-103;opacity:0}
+}
+@keyframes ink-light{
+  0%,46%,100%{opacity:0}
+  13%{opacity:.52}
+  24%{opacity:.77}
+  35%{opacity:.46}
+}
+</style>
+<g aria-hidden="true" fill="none" stroke="#deecf0" stroke-width="3.55" stroke-linecap="round" stroke-linejoin="round" style="--ink-cycle:5.5s">
+  <path class="ink-trace" d="M25 67h32" pathLength="100" style="animation-delay:-5.50s"/>
+  <path class="ink-trace" d="M75 77h17" pathLength="100" style="animation-delay:-4.95s"/>
+  <path class="ink-gleam" d="M119 70h21v9h-21z" pathLength="100" style="animation-delay:-4.54s"/>
+  <path class="ink-trace" d="M154 77h24" pathLength="100" style="animation-delay:-4.10s"/>
+  <path class="ink-trace" d="M184 47h113" pathLength="100" style="animation-delay:-3.61s"/>
+  <path class="ink-trace" d="M297 106H184" pathLength="100" style="animation-delay:-2.99s"/>
+</g>
+<!-- Local motion: end --></svg>

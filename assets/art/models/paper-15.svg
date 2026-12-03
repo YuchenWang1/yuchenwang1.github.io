@@ -1,0 +1,65 @@
+<svg id="still" xmlns="http://www.w3.org/2000/svg" width="320" height="156" viewBox="0 0 320 156" lang="zh-CN" role="img" aria-labelledby="description">
+  <desc id="description">螺栓图像经过主干特征提取与多尺度融合，四个检测尺度用于病害识别与定位。</desc>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 51 69 34l37 13v62l-51 17-37-14z" stroke="#cfdee3" stroke-width="2.1" fill="none" />
+    <path d="M18 51l36 12 52-16m-52 16v63m6-60 39-13v50l-39 13z" stroke="#93aeb8" stroke-width="1" fill="none" />
+    <path d="M75.20 69.00L72.60 73.50L67.40 73.50L64.80 69.00L67.40 64.50L72.60 64.50Z" stroke="#cfdee3" stroke-width="1.65" fill="none" />
+    <circle cx="70" cy="69" r="1.5" stroke="#93aeb8" stroke-width="1.5" fill="#93aeb8"/>
+    <path d="M92.20 63.00L89.60 67.50L84.40 67.50L81.80 63.00L84.40 58.50L89.60 58.50Z" stroke="#cfdee3" stroke-width="1.65" fill="none" />
+    <circle cx="87" cy="63" r="1.5" stroke="#93aeb8" stroke-width="1.5" fill="#93aeb8"/>
+    <path d="M75.20 89.00L72.60 93.50L67.40 93.50L64.80 89.00L67.40 84.50L72.60 84.50Z" stroke="#cfdee3" stroke-width="1.65" fill="none" />
+    <circle cx="70" cy="89" r="1.5" stroke="#93aeb8" stroke-width="1.5" fill="#93aeb8"/>
+    <path d="M92.20 83.00L89.60 87.50L84.40 87.50L81.80 83.00L84.40 78.50L89.60 78.50Z" stroke="#cfdee3" stroke-width="1.65" fill="none" />
+    <circle cx="87" cy="83" r="1.5" stroke="#93aeb8" stroke-width="1.5" fill="#93aeb8"/>
+    <path d="M75.20 108.00L72.60 112.50L67.40 112.50L64.80 108.00L67.40 103.50L72.60 103.50Z" stroke="#cfdee3" stroke-width="1.65" fill="none" />
+    <circle cx="70" cy="108" r="1.5" stroke="#93aeb8" stroke-width="1.5" fill="#93aeb8"/>
+    <path d="M92.20 102.00L89.60 106.50L84.40 106.50L81.80 102.00L84.40 97.50L89.60 97.50Z" stroke="#cfdee3" stroke-width="1.65" fill="none" />
+    <circle cx="87" cy="102" r="1.5" stroke="#93aeb8" stroke-width="1.5" fill="#93aeb8"/>
+    <path d="M79 80v-6h6m11 7v10h-8" stroke="#cfdee3" stroke-width="2.15" fill="none" />
+    <path d="M112 80h16m-5-4 5 4-5 4" stroke="#cfdee3" stroke-width="2.1" fill="none" />
+    <path d="M137 56 157 45l32 6-21 13zm0 0v7l31 8 21-13v-7" stroke="#cfdee3" stroke-width="1.9" fill="none" />
+    <path d="M132 76 148 68m26 2 18 5-23 13-37-9v-3m0 3v6l37 10 23-14v-6" stroke="#cfdee3" stroke-width="1.9" fill="none" />
+    <path d="M126 98 143 89m37 2 19 6-29 16-44-12v-3m0 3v6l44 13 29-17v-6" stroke="#cfdee3" stroke-width="1.9" fill="none" />
+    <path d="M201 82h13V28h17m-17 54v49h50m-50-77h29m-29 48h45" stroke="#93aeb8" stroke-width="1" fill="none" />
+    <path d="M232 14h28v28h-28z" stroke="#cfdee3" stroke-width="1.85" fill="none" />
+    <path d="M260 14l5-4h-28l-5 4m33 -4v28l-5 4" stroke="#93aeb8" stroke-width="1" fill="none" />
+    <path d="M244 46h22v22h-22z" stroke="#cfdee3" stroke-width="1.85" fill="none" />
+    <path d="M266 46l5-4h-22l-5 4m27 -4v22l-5 4" stroke="#93aeb8" stroke-width="1" fill="none" />
+    <path d="M259 93h16v16h-16z" stroke="#cfdee3" stroke-width="1.85" fill="none" />
+    <path d="M275 93l5-4h-16l-5 4m21 -4v16l-5 4" stroke="#93aeb8" stroke-width="1" fill="none" />
+    <path d="M266 126h11v11h-11z" stroke="#cfdee3" stroke-width="1.85" fill="none" />
+    <path d="M277 126l5-4h-11l-5 4m16 -4v11l-5 4" stroke="#93aeb8" stroke-width="1" fill="none" />
+  </g>
+<!-- Local motion: begin -->
+<style>
+.ink-trace,.ink-gleam{opacity:0}
+svg:target .ink-trace,svg:target .ink-gleam{display:none}
+@media (prefers-reduced-motion:no-preference){
+  .ink-trace,.ink-gleam{animation-duration:var(--ink-cycle);animation-iteration-count:infinite}
+  .ink-trace{animation-name:ink-pass;animation-timing-function:linear;stroke-dasharray:26 118}
+  .ink-gleam{animation-name:ink-light;animation-timing-function:ease-in-out}
+}
+@keyframes ink-pass{
+  0%{stroke-dashoffset:27;opacity:0}
+  7%{opacity:.75}
+  23%{opacity:.95}
+  41%{opacity:.68}
+  51%,100%{stroke-dashoffset:-103;opacity:0}
+}
+@keyframes ink-light{
+  0%,46%,100%{opacity:0}
+  13%{opacity:.52}
+  24%{opacity:.77}
+  35%{opacity:.46}
+}
+</style>
+<g aria-hidden="true" fill="none" stroke="#deecf0" stroke-width="3.55" stroke-linecap="round" stroke-linejoin="round" style="--ink-cycle:5.5s">
+  <path class="ink-gleam" d="M92.20 83.00L89.60 87.50L84.40 87.50L81.80 83.00L84.40 78.50L89.60 78.50Z" pathLength="100" style="animation-delay:-5.50s"/>
+  <path class="ink-trace" d="M112 80h16" pathLength="100" style="animation-delay:-4.94s"/>
+  <path class="ink-gleam" d="M137 56 157 45l32 6-21 13z" pathLength="100" style="animation-delay:-4.54s"/>
+  <path class="ink-trace" d="M201 82h13V28h17" pathLength="100" style="animation-delay:-4.05s"/>
+  <path class="ink-trace" d="M214 54h29" pathLength="100" style="animation-delay:-3.74s"/>
+  <path class="ink-trace" d="M214 102h45" pathLength="100" style="animation-delay:-3.36s"/>
+  <path class="ink-trace" d="M214 82v49h50" pathLength="100" style="animation-delay:-3.02s"/>
+</g>
+<!-- Local motion: end --></svg>

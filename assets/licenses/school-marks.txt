@@ -1,0 +1,25 @@
+教育履历中的学校标志
+
+四枚标志均来自相应学校公开的资料，归各校所有。各校标志只用于标识王瑜晨对应的教育经历。图形与文字保留原有比例，以透明底居中放置。
+
+东南大学 · seu-official.svg
+采用校方《校标标准》A1 页下方的反白圆形校标，提取原有白色矢量路径，保留大礼堂与 1902 年字样。
+https://www.seu.edu.cn/2023/0527/c47313a446813/page.htm
+https://www.seu.edu.cn/_upload/article/files/ac/79/a8ea2ec748bc97c5750feb4649af/5abe66cd-b9a4-42a3-a1ac-2a2c77d653af.pdf
+
+柏林工业大学 · berlin-official.svg
+取自学校基本标志手册印刷页 10 的反白组合标志。TU 图形与三行德文校名保留原始字形。校方传播部门对外部公开使用设有许可要求，本次交付为本地网页，未向校方申请公开使用许可。
+https://www.tu.berlin/communication/services-fuer-tu-beschaeftigte/corporate-design
+https://svn.vsp.tu-berlin.de/repos/public-svn/ueber_uns/logo/TU_Berlin_Styleguide_Logo.pdf#page=2
+
+北京交通大学 · bjtu-official.png
+采用学校「校徽及校名」PNG 套件中的「校徽反白稿」。保留原有齿轮、书本、铁砧、榔锤、链条、校名与 1896 年字样。
+https://www.bjtu.edu.cn/xxgk/xxbz/861040a4de304821bf2469a0f67d148b.htm
+https://www.bjtu.edu.cn/docs/2024-11/ffedaad85f3b427fb89cd3adc1d368d6.zip
+
+合肥工业大学 · hfut-official.png
+从学校公开文件封面的高分辨率校徽提取单色透明图，依照校级 VIS 样张核对。中文在上、英文在下，中间为主教学楼和 1945 年字样。
+https://www.hfut.edu.cn/xxgk/gdbs.htm
+https://www.hfut.edu.cn/__local/C/2D/7C/0526E43AC58A15B1F12335A2035_1A39392C_F7E6.jpeg
+https://xxgk.hfut.edu.cn/_upload/article/files/24/d9/4d13f16e4a2fa986963d75c04c47/e73de371-7b5c-4d2c-b5c0-647ae2f52307.pdf#page=1
+

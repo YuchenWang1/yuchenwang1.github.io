@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "title": "Knowledge graph-driven bridge maintenance decision-making via integrating large language models and chain-of-thought reasoning",
+    "authors": "Wang, Y. C., Zhu, Y. J., Xiong, W., & Cai, C. S.",
+    "year": 2026,
+    "meeting": "Scientific Machine Learning and Large Models in Civil Engineering",
+    "city": "香港",
+    "country": "中国",
+    "type": "分会报告"
+  },
+  {
+    "id": 2,
+    "title": "An LLM-powered agent for automated construction of bridge maintenance knowledge graph",
+    "authors": "Wang, Y. C., Xiong, W., & Cai, C. S.",
+    "year": 2025,
+    "meeting": "The 1st International Workshop on Bayesian Approach in Civil Engineering",
+    "city": "香港",
+    "country": "中国",
+    "type": "分会报告"
+  },
+  {
+    "id": 3,
+    "title": "Few-shot learning for key information extraction from bridge inspection reports",
+    "authors": "Xiong, W., Wang, Y. C., Zhu, Y. J., & Cai, C. S.",
+    "year": 2025,
+    "meeting": "Computing in Civil Engineering 2024: Artificial Intelligence, Automation and Robotics, and Human-Centered Innovations",
+    "city": "匹兹堡",
+    "country": "美国",
+    "type": "分会报告"
+  },
+  {
+    "id": 4,
+    "title": "Domain-specific information extraction in bridge inspection reports using enhanced pre-trained language models",
+    "authors": "Wang, Y. C., Zhu, Y. J., & Cai, C. S.",
+    "year": 2024,
+    "meeting": "4th IABSE Young Engineers Colloquium in East Asia",
+    "city": "香港",
+    "country": "中国",
+    "type": "分会报告"
+  },
+  {
+    "id": 5,
+    "title": "Enhancing information extraction using pre-trained language model in the bridge inspection domain",
+    "authors": "Wang, Y. C., Zhu, Y. J., Xiong, W., & Cai, C. S.",
+    "year": 2023,
+    "meeting": "12th International Conference on Structural Health Monitoring of Intelligent Infrastructure",
+    "city": "杭州",
+    "country": "中国",
+    "type": "分会报告"
+  },
+  {
+    "id": 6,
+    "title": "基于领域-任务迁移学习加强的桥梁检测信息提取方法",
+    "authors": "熊文, 王瑜晨.",
+    "year": 2024,
+    "meeting": "第三届全国桥梁智能检测与安全评价技术论坛",
+    "city": "重庆",
+    "country": "中国",
+    "type": "大会报告"
+  }
+]

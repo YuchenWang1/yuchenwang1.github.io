@@ -1,0 +1,96 @@
+{
+  "name": "王瑜晨",
+  "enFirst": "Yuchen",
+  "enLast": "Wang",
+  "phone": "18800115331",
+  "phoneDisplay": "188 0011 5331",
+  "email": "yuchenwang@seu.edu.cn",
+  "graduation": "2026.12",
+  "university": "东南大学",
+  "position": "博士研究生",
+  "major": "土木工程",
+  "field": "桥梁智能评估与养护决策",
+  "focusMethod": "大语言模型",
+  "focusSubject": "桥梁养护",
+  "overview": "以知识图谱与大语言模型为核心，开展桥梁结构状态评估、管养知识挖掘与病害精准决策研究。",
+  "publishedIF": ">84",
+  "scholarshipYear": 2026,
+  "copyrightYear": 2026,
+  "education": [
+    {
+      "years": "2023 – 2026",
+      "school": "东南大学",
+      "degree": "博士 · 土木工程",
+      "mentors": "导师：蔡春声（千人计划）｜副导师：熊文（国家优青）、朱彦洁"
+    },
+    {
+      "years": "2025 – 2026",
+      "school": "德国柏林工业大学",
+      "en": "Technische Universität Berlin",
+      "degree": "国家公派联合培养博士生 · 土木工程",
+      "mentors": "导师：Timo Hartmann（副校长、AEI 主编）"
+    },
+    {
+      "years": "2019 – 2022",
+      "school": "北京交通大学",
+      "degree": "硕士 · 土木工程",
+      "mentors": "导师：韩冰（院长）"
+    },
+    {
+      "years": "2015 – 2019",
+      "school": "合肥工业大学",
+      "degree": "本科 · 土木工程",
+      "mentors": ""
+    }
+  ],
+  "evaluation": {
+    "organizer": "中国公路学会",
+    "project": "桥梁服役状态全域点云感知与智能评估关键技术及应用",
+    "result": "国际领先水平",
+    "contribution": "知识图谱与垂域大模型驱动的养护决策",
+    "innovation": 3
+  },
+  "application": {
+    "title": "2026年度中国交通运输协会科学技术奖（科技进步奖）",
+    "role": "唯一学生完成人"
+  },
+  "honors": [
+    {
+      "date": "2026.10",
+      "title": "博士研究生国家奖学金",
+      "detail": ""
+    },
+    {
+      "date": "2025.11",
+      "title": "首届中国研究生智能建造创新大赛全国总决赛亚军",
+      "detail": "数字桥梁智能体：病害全域感知与协同决策系统 · 队长"
+    },
+    {
+      "date": "2020.10",
+      "title": "北京交通大学智瑾专项奖学金",
+      "detail": "最高等级奖学金"
+    },
+    {
+      "date": "2020.10",
+      "title": "北京交通大学研究生一等学业奖学金",
+      "detail": "连续三年"
+    }
+  ],
+  "reviewer": [
+    "Automation in Construction",
+    "Advanced Engineering Informatics",
+    "Engineering Structures",
+    "Engineering Applications of Artificial Intelligence",
+    "Knowledge-Based Systems",
+    "Applied Soft Computing"
+  ],
+  "mentoring": {
+    "count": 3,
+    "topics": [
+      "空心板梁桥养护决策",
+      "桥梁水下病害处治",
+      "长大桥梁智能管养"
+    ]
+  },
+  "academicLinks": []
+}

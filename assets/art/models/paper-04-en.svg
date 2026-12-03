@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="still" viewBox="0 0 320 156" width="320" height="156" role="img" aria-labelledby="t d" lang="en">
+  <title id="t">Bridge condition assessment with multiple inspection data types</title>
+  <desc id="d">Features from distinct inspection data types are extracted, weighted by channel and fused to classify bridge condition.</desc>
+  <g stroke-linecap="round" stroke-linejoin="round">
+  <rect x="12" y="24" width="41" height="12" rx="1" fill="none" stroke="#cfdee3" stroke-width="1.8"/>
+  <path d="M20.2 24v12" fill="none" stroke="#93aeb8" stroke-width="1"/>
+  <path d="M28.4 24v12" fill="none" stroke="#93aeb8" stroke-width="1"/>
+  <path d="M36.6 24v12" fill="none" stroke="#93aeb8" stroke-width="1"/>
+  <path d="M44.8 24v12" fill="none" stroke="#93aeb8" stroke-width="1"/>
+  <rect x="29.4" y="25" width="6.2" height="10" rx="0" fill="#93aeb8" fill-opacity="0.25" stroke="#93aeb8" stroke-width="1"/>
+  <rect x="45.8" y="25" width="6.2" height="10" rx="0" fill="#93aeb8" fill-opacity="0.25" stroke="#93aeb8" stroke-width="1"/>
+  <path d="M54 30h18" fill="none" stroke="#93aeb8" stroke-width="1"/>
+  <path d="M72 30m-4 -3 4 3-4 3" fill="none" stroke="#93aeb8" stroke-width="1"/>
+  <path d="m75 25 15-7 17 7-15 8Zm0 0v7l17 8 15-7v-8" fill="#cfdee3" fill-opacity="0.08" stroke="#cfdee3" stroke-width="2"/>
+  <path d="M108 30h16" fill="none" stroke="#93aeb8" stroke-width="1"/>
+  <path d="M124 30m-4 -3 4 3-4 3" fill="none" stroke="#93aeb8" stroke-width="1"/>
+  <rect x="12" y="67" width="41" height="12" rx="1" fill="none" stroke="#cfdee3" stroke-width="1.8"/>
+  <path d="M20.2 67v12" fill="none" stroke="#93aeb8" stroke-width="1"/>
+  <path d="M28.4 67v12" fill="none" stroke="#93aeb8" stroke-width="1"/>
+  <path d="M36.6 67v12" fill="none" stroke="#93aeb8" stroke-width="1"/>
+  <path d="M44.8 67v12" fill="none" stroke="#93aeb8" stroke-width="1"/>
+  <rect x="21.2" y="68" width="6.2" height="10" rx="0" fill="#93aeb8" fill-opacity="0.25" stroke="#93aeb8" stroke-width="1"/>
+  <rect x="37.599999999999994" y="68" width="6.2" height="10" rx="0" fill="#93aeb8" fill-opacity="0.25" stroke="#93aeb8" stroke-width="1"/>
+  <path d="M54 73h18" fill="none" stroke="#93aeb8" stroke-width="1"/>
+  <path d="M72 73m-4 -3 4 3-4 3" fill="none" stroke="#93aeb8" stroke-width="1"/>
+  <path d="m75 68 15-7 17 7-15 8Zm0 0v7l17 8 15-7v-8" fill="#cfdee3" fill-opacity="0.08" stroke="#cfdee3" stroke-width="2"/>
+  <path d="M108 73h16" fill="none" stroke="#93aeb8" stroke-width="1"/>
+  <path d="M124 73m-4 -3 4 3-4 3" fill="none" stroke="#93aeb8" stroke-width="1"/>
+  <rect x="12" y="110" width="41" height="12" rx="1" fill="none" stroke="#cfdee3" stroke-width="1.8"/>
+  <path d="M20.2 110v12" fill="none" stroke="#93aeb8" stroke-width="1"/>
+  <path d="M28.4 110v12" fill="none" stroke="#93aeb8" stroke-width="1"/>
+  <path d="M36.6 110v12" fill="none" stroke="#93aeb8" stroke-width="1"/>
+  <path d="M44.8 110v12" fill="none" stroke="#93aeb8" stroke-width="1"/>
+  <rect x="13.0" y="111" width="6.2" height="10" rx="0" fill="#93aeb8" fill-opacity="0.25" stroke="#93aeb8" stroke-width="1"/>
+  <rect x="37.599999999999994" y="111" width="6.2" height="10" rx="0" fill="#93aeb8" fill-opacity="0.25" stroke="#93aeb8" stroke-width="1"/>
+  <path d="M54 116h18" fill="none" stroke="#93aeb8" stroke-width="1"/>
+  <path d="M72 116m-4 -3 4 3-4 3" fill="none" stroke="#93aeb8" stroke-width="1"/>
+  <path d="m75 111 15-7 17 7-15 8Zm0 0v7l17 8 15-7v-8" fill="#cfdee3" fill-opacity="0.08" stroke="#cfdee3" stroke-width="2"/>
+  <path d="M108 116h16" fill="none" stroke="#93aeb8" stroke-width="1"/>
+  <path d="M124 116m-4 -3 4 3-4 3" fill="none" stroke="#93aeb8" stroke-width="1"/>
+  <path d="M130 19q7 4 14 0v108q-7-4-14 0Z" fill="#cfdee3" fill-opacity="0.18" stroke="#cfdee3" stroke-width="2"/>
+  <text x="137" y="149" fill="#cfdee3" stroke="none" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.3">SE</text>
+  <path d="M144 30h17" fill="none" stroke="#93aeb8" stroke-width="1"/>
+  <rect x="163" y="24" width="22" height="12" rx="1" fill="none" stroke="#93aeb8" stroke-width="1"/>
+  <path d="M169 26v8" fill="none" stroke="#cfdee3" stroke-width="2"/>
+  <path d="M186 30h13" fill="none" stroke="#93aeb8" stroke-width="1"/>
+  <path d="M144 73h17" fill="none" stroke="#93aeb8" stroke-width="1"/>
+  <rect x="163" y="67" width="22" height="12" rx="1" fill="none" stroke="#93aeb8" stroke-width="1"/>
+  <path d="M173 69v8" fill="none" stroke="#cfdee3" stroke-width="2"/>
+  <path d="M186 73h13" fill="none" stroke="#93aeb8" stroke-width="1"/>
+  <path d="M144 116h17" fill="none" stroke="#93aeb8" stroke-width="1"/>
+  <rect x="163" y="110" width="22" height="12" rx="1" fill="none" stroke="#93aeb8" stroke-width="1"/>
+  <path d="M177 112v8" fill="none" stroke="#cfdee3" stroke-width="2"/>
+  <path d="M186 116h13" fill="none" stroke="#93aeb8" stroke-width="1"/>
+  <path d="M199 30h4q7 0 7 7v24m0 26v22q0 7-7 7h-4m-4-43h5" fill="none" stroke="#93aeb8" stroke-width="1"/>
+  <circle cx="211" cy="73" r="10.5" fill="none" stroke="#cfdee3" stroke-width="1.8"/>
+  <path d="M205 73h12m-6-6v12" fill="none" stroke="#cfdee3" stroke-width="2"/>
+  <path d="M223 73h23" fill="none" stroke="#93aeb8" stroke-width="1"/>
+  <path d="M246 73m-4 -3 4 3-4 3" fill="none" stroke="#93aeb8" stroke-width="1"/>
+  <path d="M254 94h42m-40 0v-11h7v11m6 0V61h7v33m6 0V72h7v22" fill="#cfdee3" fill-opacity="0.12" stroke="#cfdee3" stroke-width="2"/>
+  <path d="M254 56q12-12 21-10t21 11" fill="none" stroke="#93aeb8" stroke-width="1" stroke-dasharray="3 4"/>
+  <text x="273" y="119" fill="#cfdee3" stroke="none" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="12" style="font-size:11.1px">Condition rating</text>
+  </g>
+<!-- Local motion: begin -->
+<style>
+.ink-trace,.ink-gleam{opacity:0}
+svg:target .ink-trace,svg:target .ink-gleam{display:none}
+@media (prefers-reduced-motion:no-preference){
+  .ink-trace,.ink-gleam{animation-duration:var(--ink-cycle);animation-iteration-count:infinite}
+  .ink-trace{animation-name:ink-pass;animation-timing-function:linear;stroke-dasharray:26 118}
+  .ink-gleam{animation-name:ink-light;animation-timing-function:ease-in-out}
+}
+@keyframes ink-pass{
+  0%{stroke-dashoffset:27;opacity:0}
+  7%{opacity:.75}
+  23%{opacity:.95}
+  41%{opacity:.68}
+  51%,100%{stroke-dashoffset:-103;opacity:0}
+}
+@keyframes ink-light{
+  0%,46%,100%{opacity:0}
+  13%{opacity:.52}
+  24%{opacity:.77}
+  35%{opacity:.46}
+}
+</style>
+<g aria-hidden="true" fill="none" stroke="#deecf0" stroke-width="3.55" stroke-linecap="round" stroke-linejoin="round" style="--ink-cycle:5.5s">
+  <path class="ink-trace" d="M54 30h18" pathLength="100" style="animation-delay:-5.50s"/>
+  <path class="ink-trace" d="M54 73h18" pathLength="100" style="animation-delay:-5.30s"/>
+  <path class="ink-trace" d="M54 116h18" pathLength="100" style="animation-delay:-5.08s"/>
+  <path class="ink-trace" d="M199 30h4q7 0 7 7v24" pathLength="100" style="animation-delay:-4.15s"/>
+  <path class="ink-trace" d="M199 116h4q7 0 7-7V87" pathLength="100" style="animation-delay:-4.04s"/>
+  <path class="ink-trace" d="M223 73h23" pathLength="100" style="animation-delay:-3.36s"/>
+  <path class="ink-gleam" d="M269 94V61h7v33" pathLength="100" style="animation-delay:-2.95s"/>
+</g>
+<!-- Local motion: end --></svg>

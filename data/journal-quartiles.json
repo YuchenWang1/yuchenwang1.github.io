@@ -1,0 +1,128 @@
+{
+  "jif_year": 2025,
+  "release_year": 2026,
+  "source": "https://uefiscdi.gov.ro/resource-832709-JCR-2025.iunie-2026.site.pdf",
+  "journals": {
+    "Automation in Construction": {
+      "quartile": "Q1",
+      "categories": [
+        {
+          "name": "CONSTRUCTION & BUILDING TECHNOLOGY",
+          "page": 195
+        },
+        {
+          "name": "ENGINEERING, CIVIL",
+          "page": 292
+        }
+      ]
+    },
+    "Advanced Engineering Informatics": {
+      "quartile": "Q1",
+      "categories": [
+        {
+          "name": "COMPUTER SCIENCE, ARTIFICIAL INTELLIGENCE",
+          "page": 145
+        },
+        {
+          "name": "ENGINEERING, MULTIDISCIPLINARY",
+          "page": 326
+        }
+      ]
+    },
+    "Engineering Applications of Artificial Intelligence": {
+      "quartile": "Q1",
+      "categories": [
+        {
+          "name": "AUTOMATION & CONTROL SYSTEMS",
+          "page": 45
+        },
+        {
+          "name": "COMPUTER SCIENCE, ARTIFICIAL INTELLIGENCE",
+          "page": 148
+        },
+        {
+          "name": "ENGINEERING, ELECTRICAL & ELECTRONIC",
+          "page": 299
+        },
+        {
+          "name": "ENGINEERING, MULTIDISCIPLINARY",
+          "page": 327
+        }
+      ]
+    },
+    "Developments in the Built Environment": {
+      "quartile": "Q1",
+      "categories": [
+        {
+          "name": "CONSTRUCTION & BUILDING TECHNOLOGY",
+          "page": 196
+        },
+        {
+          "name": "ENGINEERING, CIVIL",
+          "page": 293
+        }
+      ]
+    },
+    "Communications Engineering": {
+      "quartile": "Q1",
+      "categories": [
+        {
+          "name": "ENGINEERING, MULTIDISCIPLINARY",
+          "page": 326
+        }
+      ]
+    },
+    "Journal of Civil Structural Health Monitoring": {
+      "quartile": "Q1",
+      "categories": [
+        {
+          "name": "ENGINEERING, CIVIL",
+          "page": 295
+        }
+      ]
+    },
+    "Structural Health Monitoring": {
+      "quartile": "Q1",
+      "categories": [
+        {
+          "name": "ENGINEERING, MULTIDISCIPLINARY",
+          "page": 331
+        },
+        {
+          "name": "INSTRUMENTS & INSTRUMENTATION",
+          "page": 480
+        }
+      ]
+    },
+    "Thin-Walled Structures": {
+      "quartile": "Q1",
+      "categories": [
+        {
+          "name": "ENGINEERING, CIVIL",
+          "page": 297
+        },
+        {
+          "name": "ENGINEERING, MECHANICAL",
+          "page": 325
+        },
+        {
+          "name": "MECHANICS",
+          "page": 614
+        }
+      ]
+    },
+    "Journal of Reinforced Plastics and Composites": {
+      "quartile": "Q3",
+      "categories": [
+        {
+          "name": "MATERIALS SCIENCE, COMPOSITES",
+          "page": 559
+        },
+        {
+          "name": "POLYMER SCIENCE",
+          "page": 789
+        }
+      ]
+    }
+  }
+}

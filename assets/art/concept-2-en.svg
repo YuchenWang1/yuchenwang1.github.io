@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="still" viewBox="0 0 360 182" width="360" height="182" lang="en" role="img" aria-labelledby="title desc">
+  <title id="title">Extracting entities and relations from a bridge inspection report</title>
+  <desc id="desc">An example report identifies a pier and a crack. The resulting knowledge graph connects the bridge to its pier and the pier to the crack it exhibits.</desc>
+  <defs>
+    <linearGradient id="sheet" x2=".9" y2="1">
+      <stop stop-color="#5a717b" stop-opacity=".58"/>
+      <stop offset="1" stop-color="#22353f" stop-opacity=".76"/>
+    </linearGradient>
+    <linearGradient id="node" x2=".7" y2="1">
+      <stop stop-color="#425d67"/><stop offset="1" stop-color="#233941"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text {font-family:system-ui,&quot;PingFang SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;font-size:15px;font-weight:520;fill:#dce3e3;}
+    .field {font-size:13.5px;fill:#b2c2c8;}
+    .entity {fill:#ddf0f1;font-weight:600;}
+    .verb {font-size:14px;fill:#aec9d0;}
+    .fine {stroke:#81969d;stroke-width:1;fill:none;}
+    .relation {stroke:#acc5cd;stroke-width:1.55;fill:none;}
+    .motion {stroke:#e5f6f7;stroke-width:2.1;fill:none;stroke-dasharray:11 89;opacity:0;}
+    .entity-packet,.rel-trace {opacity:0;pointer-events:none}
+    .rel-trace {stroke:#c4e5e8;stroke-width:2.6;stroke-dasharray:42 108;fill:none}
+    @media (prefers-reduced-motion:no-preference) {
+      .motion {animation:extract 4.8s ease-out infinite;}
+      .token-part,.token-defect {animation:select-word 4.8s ease-in-out infinite;}
+      .token-defect {animation-delay:.32s}
+      .entity-packet {animation:carry-entity 4.8s linear infinite}
+      .rel-trace {animation:follow-edge 4.8s ease-out infinite}
+      .rel-trace.second {animation-delay:.46s}
+      .graph-node {animation:node-readout 4.8s ease-out infinite}
+    }
+    @keyframes select-word {0%,55%,100%{fill-opacity:.12} 12%,31%{fill-opacity:.49}}
+    @keyframes carry-entity {
+      0%,12%{opacity:0;transform:translate(96px,79px)}
+      18%{opacity:1;transform:translate(108px,79px)}
+      29%{transform:translate(121px,94px)} 53%{opacity:1;transform:translate(176px,94px)}
+      60%,100%{opacity:0;transform:translate(181px,94px)}
+    }
+    @keyframes follow-edge {0%,38%{stroke-dashoffset:42;opacity:0} 46%,65%{opacity:1} 86%,100%{stroke-dashoffset:-100;opacity:0}}
+    @keyframes node-readout {0%,42%,100%{fill:#30434d} 62%,77%{fill:#5a7881}}
+    @keyframes extract {0%,12% {stroke-dashoffset:100;opacity:0} 20%,60% {opacity:.85} 74%,100% {stroke-dashoffset:0;opacity:0}}
+    svg:target .motion,svg:target .rel-trace,svg:target .entity-packet {display:none}
+    svg:target .token-part,svg:target .token-defect,svg:target .graph-node {animation:none}
+  </style>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <!-- A folded report with a two-field inspection record. -->
+    <path d="M15 24H6v132h94v-8" stroke="#748a93" stroke-width="1.2" fill="#24343d"/>
+    <path d="M13 17h76l18 17v115H13z" fill="url(#sheet)" stroke="#b7c7cb" stroke-width="1.45"/>
+    <path d="M89 18v17h18" stroke="#adc1c7" fill="#526871" stroke-width="1.1"/>
+    <text x="21" y="38" font-weight="610" style="font-size:12.6px">Inspection<tspan x="21" dy="14">report</tspan></text>
+    <path d="M22 61h74" class="fine"/>
+    <text x="18" y="84" class="field" style="font-size:11.7px">Part</text>
+    <rect class="token-part" x="56" y="68" width="40" height="21" rx="2" fill="#a6d7de" fill-opacity=".12"/>
+    <text x="76" y="84" class="entity" text-anchor="middle" style="font-size:12px">Pier</text>
+    <text x="18" y="113" class="field" style="font-size:10.8px">Defect</text>
+    <rect class="token-defect" x="56" y="97" width="40" height="21" rx="2" fill="#a6d7de" fill-opacity=".12"/>
+    <text x="76" y="113" class="entity" text-anchor="middle" style="font-size:12px">Crack</text>
+    <path d="M22 129h42m6 0h24m-72 6h52" class="fine" opacity=".73"/>
+    <!-- Two marked words leave a single record as entities. -->
+    <path d="M97 79h16l8 10m-24 20h16l8-10m0-10v10m0-5h56m-5-4 5 4-5 4" class="fine"/>
+    <path d="M98 79h15l8 10v5h56" pathLength="100" class="motion"/>
+    <rect class="entity-packet" x="-3" y="-3" width="6" height="6" rx="1.2" fill="#d6eef0"/>
+    <text x="146" y="79" class="verb" text-anchor="middle" style="font-size:12.3px">Extract</text>
+
+    <!-- Both directional links have visible semantic predicates. -->
+    <text x="267" y="16" text-anchor="middle" style="font-size:13.1px">Maintenance<tspan x="267" dy="15">knowledge graph</tspan></text>
+    <path d="M211 73c0 20 13 36 25 48m-7-2 7 2-1-7" class="relation"/>
+    <text x="192" y="104" class="verb" text-anchor="middle" style="font-size:11.1px">contains</text>
+    <path d="M269 127c19-10 31-22 42-40m-6 3 6-3v7" class="relation"/>
+    <path class="rel-trace" pathLength="100" d="M211 73c0 20 13 36 25 48"/>
+    <path class="rel-trace second" pathLength="100" d="M269 127c19-10 31-22 42-40"/>
+    <text x="317" y="119" class="verb" text-anchor="middle" style="font-size:11.1px">exhibits</text>
+    <g stroke="#98afb6" stroke-width="1.4" fill="#2b3e48">
+      <path d="M187 46h48l6 6v20h-54z"/>
+      <path d="M221 124h49l6 6v21h-55z" fill="url(#node)" stroke="#b6d3da"/>
+      <rect class="graph-node" x="296" y="58" width="54" height="27" rx="13.5" fill="url(#node)" stroke="#b6d3da"/>
+    </g>
+    <text x="213" y="65" text-anchor="middle" style="font-size:13px">Bridge</text>
+    <text x="248" y="144" class="entity" text-anchor="middle" style="font-size:13.3px">Pier</text>
+    <text x="323" y="77" class="entity" text-anchor="middle" style="font-size:13.2px">Crack</text>
+  </g>
+</svg>

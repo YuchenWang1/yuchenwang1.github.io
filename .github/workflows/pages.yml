@@ -1,0 +1,50 @@
+name: Rebuild academic homepage
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/**'
+      - 'src/**'
+      - 'scripts/**'
+      - 'assets/art/models/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: rebuild-academic-homepage
+  cancel-in-progress: false
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - name: Regenerate the homepage from the latest sources
+        id: generate
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git switch -C rebuild-homepage FETCH_HEAD
+            python3 scripts/build.py
+            if git diff --quiet -- index.html; then exit 0; fi
+            git add -- index.html
+            git commit -m 'Rebuild bilingual homepage'
+            if git push origin HEAD:main; then
+              echo 'updated=true' >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+          done
+          exit 1
+      - name: Publish the generated homepage
+        if: steps.generate.outputs.updated == 'true' || github.event_name == 'workflow_dispatch'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"

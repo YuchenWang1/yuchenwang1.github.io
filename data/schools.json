@@ -1,0 +1,22 @@
+{
+  "东南大学": {
+    "src": "assets/art/schools/seu-official.svg",
+    "title": "东南大学校标",
+    "source": "https://www.seu.edu.cn/2023/0527/c47313a446813/page.htm"
+  },
+  "德国柏林工业大学": {
+    "src": "assets/art/schools/berlin-official.svg",
+    "title": "柏林工业大学 TU 与德文校名标志",
+    "source": "https://svn.vsp.tu-berlin.de/repos/public-svn/ueber_uns/logo/TU_Berlin_Styleguide_Logo.pdf#page=2"
+  },
+  "北京交通大学": {
+    "src": "assets/art/schools/bjtu-official.png",
+    "title": "北京交通大学校徽",
+    "source": "https://www.bjtu.edu.cn/xxgk/xxbz/861040a4de304821bf2469a0f67d148b.htm"
+  },
+  "合肥工业大学": {
+    "src": "assets/art/schools/hfut-official.png",
+    "title": "合肥工业大学校徽",
+    "source": "https://www.hfut.edu.cn/xxgk/gdbs.htm"
+  }
+}

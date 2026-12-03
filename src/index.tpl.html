@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#151515">
+  <script src="assets/preferences.js"></script>
+  <title>$page_title</title>
+  <meta name="description" content="$description">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="$page_title">
+  <meta property="og:description" content="$description">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:image" content="assets/art/share-card.png">
+  <meta property="og:image:alt" content="王瑜晨个人学术网站，冰蓝色雾光下的斜拉桥">
+  <link rel="icon" href="assets/art/mark.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="assets/art/bridge-night.webp" fetchpriority="high">
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/story.css">
+  <link rel="stylesheet" href="assets/bridge-atmosphere.css">
+  <link rel="stylesheet" href="assets/bridge-day.css">
+  <link rel="stylesheet" href="assets/bridge-motion.css">
+  <link rel="stylesheet" href="assets/appearance.css">
+  <link rel="stylesheet" href="assets/editorial.css">
+  <link rel="stylesheet" href="assets/opening.css">
+  <link rel="stylesheet" href="assets/chapter-nav.css">
+</head>
+<body>
+<a class="skip" href="#profile">跳到主要内容</a>
+<div class="bridge-world" id="bridge-world" aria-hidden="true">
+  <div class="camera-stage"><div class="camera-crop">
+    <img class="bridge-image" src="assets/art/bridge-night.webp" width="1672" height="941" decoding="async" fetchpriority="high" alt="">
+    <div class="opening-distance"><i></i></div>
+    $bridge_motion
+    <div class="water-reflection"></div>
+  </div></div>
+  <div class="atmosphere"></div><div class="lens-halo"></div><div class="world-shade"></div>
+</div>
+<div class="film" aria-hidden="true"></div>
+<header class="mast" id="mast">
+  <div class="mast-inner">
+    <a class="signature" href="#home" aria-label="王瑜晨，返回首页"><img class="site-mark" src="assets/art/mark.svg" width="42" height="33" alt=""><span class="wordmark-name">王瑜晨</span></a>
+    <details class="mast-place" id="mobile-menu"><summary aria-label="全站目录" aria-controls="menu-chapters" title="全站目录"><svg class="menu-symbol" aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 7h16"/><path d="M2 13h16"/></svg><span id="mobile-chapter">首页</span></summary><nav id="menu-chapters" aria-label="全站目录" data-lenis-prevent>$mobile_navigation</nav></details>
+    <div class="mast-actions"><a class="contact-link" href="#contact"><span class="roll" data-label="联系">联系</span></a>$download $preferences</div>
+  </div>
+</header>
+<nav class="rail" aria-label="章节导航">
+  <ol>$navigation</ol>
+</nav>
+$paper_navigation
+<div class="readout" aria-hidden="true"><span id="readout-chapter">00</span><span class="readout-slash">/</span>08<i><b></b></i></div>
+<main id="main-content">
+<section class="hero" id="home" data-chapter="首页" aria-labelledby="hero-title">
+  <div class="hero-stage">
+    <div class="opening-poster" aria-labelledby="cover-title">
+      <div class="opening-type">
+        <h1 class="opening-title" id="cover-title" lang="en" translate="no"><span class="sr-only">$enFirst $enLast</span>$opening_wordmark</h1>
+        <p class="opening-topic"><span data-en-text="Large Language Models">$focusMethod</span><i aria-hidden="true">×</i><span data-en-text="Bridge Maintenance">$focusSubject</span></p>
+      </div>
+      <nav class="opening-keywords" aria-label="三个研究方向">$hero_directions</nav>
+      <a class="opening-next" href="#profile" aria-label="阅读个人简介"><span>向下阅读</span><i aria-hidden="true"></i></a>
+    </div>
+  <div class="wrap hero-inner" id="profile">
+    <div class="hero-feature">
+      <div class="identity">
+        <h1 id="hero-title"><span class="chinese-name" lang="zh-CN" translate="no">$name</span><span class="latin-name" lang="en" translate="no"><span class="given-name">$enFirst</span> <span class="surname">$enLast</span></span></h1>
+        <h2 class="hero-field"><b data-en-text="LLMs">$focusMethod</b> <span class="focus-subject"><i aria-hidden="true">×</i> <em data-en-text="Bridge Maintenance">$focusSubject</em></span></h2>
+        <nav class="hero-directions" aria-label="三个研究方向">$hero_directions</nav>
+        <div class="contact-line">$hero_contact</div>
+      </div>
+    </div>
+    <div class="metric-panel" aria-label="十项学术指标">$metrics
+      <section class="metric-sheet" id="metric-detail" aria-label="学术指标详情" hidden>
+        <button type="button" class="sheet-close" id="close-metric" aria-label="关闭详情，返回全部指标">返回指标 <b aria-hidden="true">×</b></button>
+        $metric_details
+      </section>
+    </div>
+    <a class="scroll-cue" href="#education" aria-label="向下阅读教育背景"><span>向下阅读</span><i></i></a>
+  </div>
+  </div>
+  <div class="opening-runway" aria-hidden="true"></div>
+</section>
+$education_section
+$research_section
+$publication_section
+$project_section
+$evaluation_section
+$honors_section
+$conference_section
+$service_section
+</main>
+<footer id="contact" class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid $profiles_class" data-story="footer">
+      <div class="footer-sign" lang="en">$enFirst<br><span>$enLast</span></div>
+      <div class="foot-links"><h2>联系</h2>$footer_contact</div>
+      $academic_profiles
+      <div class="foot-links"><h2>学术简历</h2>$footer_download</div>
+    </div>
+    <div class="copyright" data-story="footer"><span>© $copyrightYear $enFirst $enLast · Southeast University · Nanjing</span><a href="#home">回到顶部 <span aria-hidden="true">↑</span></a></div>
+  </div>
+</footer>
+<dialog class="research-dialog" id="research-detail" aria-label="研究方向详情" data-lenis-prevent>
+  <div class="dialog-bar"><span>研究方向</span>$preferences<button type="button" id="close-detail" aria-label="关闭研究详情"><span>关闭</span><b aria-hidden="true">×</b></button></div>
+  <div class="dialog-scroll" data-lenis-prevent>$dialog_content</div>
+</dialog>
+<span class="sr-only" role="status" id="copy-status"></span>
+<!-- bilingual-copy -->
+<script src="assets/language.js"></script>
+<script src="assets/camera.js"></script>
+<script src="assets/bridge-motion.js"></script>
+<script src="assets/bridge-atmosphere.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

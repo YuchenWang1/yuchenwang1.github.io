@@ -1,0 +1,81 @@
+/* The daytime grade shares the original bridge scene's 1672 × 941 coordinates. */
+html[data-theme="light"] #bridge-world {
+  background:#dce7e9;
+}
+
+html[data-theme="light"] #bridge-world .camera-crop {
+  background-color:#d9e5e7;
+}
+/* The original scene stays beneath the new exposure during a cold load. */
+html[data-theme="light"] #bridge-world .bridge-image {
+  opacity:.67;
+  filter:saturate(.56) brightness(2.05) contrast(.41) brightness(1.5);
+}
+html[data-theme="light"] #bridge-world .camera-crop::before {
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:1;
+  pointer-events:none;
+  background:url("art/bridge-day.webp") center / 100% 100% no-repeat;
+  filter:blur(.65px) saturate(.96);
+}
+html[data-theme="light"] body.reading-glass #bridge-world .camera-crop::before {
+  filter:blur(2.3px) saturate(.76);
+}
+
+html[data-theme="light"] #bridge-world .bridge-activity {z-index:3;}
+html[data-theme="light"] #bridge-world .bridge-life {
+  opacity:.92;
+  filter:saturate(.70) contrast(.97);
+}
+html[data-theme="light"] body.reading-glass #bridge-world .bridge-life {
+  opacity:.68;
+  filter:saturate(.62) blur(.40px);
+}
+html[data-theme="light"] #bridge-world .water-reflection {
+  z-index:4;
+  background:radial-gradient(ellipse 7% 5% at 75% 84%,#fff6d53a,transparent 95%);
+}
+
+html[data-theme="light"] #bridge-world .bridge-air {
+  z-index:2;
+  mix-blend-mode:screen;
+  opacity:.82;
+}
+html[data-theme="light"] body.reading-glass #bridge-world .bridge-air {
+  opacity:.65;
+}
+html[data-theme="light"] #bridge-world > .lens-halo {
+  background:radial-gradient(ellipse at center,#fff5dd4f 0%,#e7fcfc25 23%,transparent 67%);
+  opacity:.58;
+}
+html[data-theme="light"] #bridge-world > .world-shade {
+  background:
+    linear-gradient(90deg,#f3f5f1a1 0%,#f1f5f181 30%,#eaf3f238 53%,transparent 75%),
+    linear-gradient(180deg,#ebf3f033,transparent 28%,transparent 67%,#dce8e742);
+}
+html[data-theme="light"] #bridge-world > .world-shade::after {
+  background:
+    linear-gradient(100deg,#f1f4f0df 0%,#f0f3efd5 36%,#ebf1eeb8 62%,#e8f0ed9e 100%),
+    linear-gradient(180deg,#edf2ef1a,transparent 37%,#eaf0ed24);
+}
+html[data-theme="light"] #bridge-world.has-optical-field > .world-shade::after {
+  mask-image:linear-gradient(90deg,#000 42%,#000f 56%,#000d 83%,#000c);
+}
+
+@media (max-width:680px) {
+  html[data-theme="light"] #bridge-world > .world-shade {
+    background:
+      linear-gradient(96deg,#f2f5efad 0%,#f1f5ef83 41%,#edf3ef32 72%,transparent),
+      linear-gradient(0deg,#dfeae736,transparent 38%);
+  }
+  html[data-theme="light"] #bridge-world > .world-shade::after {
+    background:linear-gradient(95deg,#f0f3efdf,#edf2efc4 55%,#e5eeeca6);
+  }
+}
+
+@media (prefers-reduced-motion:reduce) {
+  html[data-theme="light"] #bridge-world .bridge-air {opacity:.66;}
+  html[data-theme="light"] #bridge-world :is(.bridge-image,.bridge-life) {transition:none;}
+}

@@ -1,0 +1,171 @@
+/* Reading controls share one position in the masthead and research overlay. */
+html.localizing body {visibility:hidden;}
+.view-controls {display:inline-flex;flex:none;align-items:center;gap:1px;padding:2px;border:1px solid #b8cdd54d;border-radius:24px;background:#12242e70;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);}
+.view-controls .view-button {display:inline-flex;justify-content:center;align-items:center;gap:6px;min-width:37px;min-height:32px;padding:3px 10px;border:0;border-radius:20px;background:none;color:#eaf0ed;font:590 12px/1.2 var(--sans);letter-spacing:.012em;white-space:nowrap;touch-action:manipulation;}
+.view-controls .view-button:is(:hover,:focus-visible) {background:#c7dfe325;}
+.view-controls .theme-button {padding-inline:9px 11px;}
+.theme-button svg {width:16px;height:16px;flex:none;}
+.theme-button .theme-moon,html[data-theme="light"] .theme-button .theme-sun {display:none;}
+html[data-theme="light"] .theme-button .theme-moon {display:block;}
+.mast-actions {gap:clamp(10px,1.1vw,21px);}
+.dialog-bar {gap:14px;}
+.dialog-bar .view-controls {margin-left:auto;}
+.identity .hero-field>b {font:inherit;}
+.metric-panel .metric[data-metric="0"] .metric-value {color:var(--highlight);}
+html[lang="en"] {--song:var(--display);}
+html[lang="en"] .chinese-name {font-family:"ArchiveSong", "Songti SC","STSong",serif;}
+html[lang="en"] .chapter-heading .section-line>span:last-child {display:none;}
+html[lang="en"] .scrub-unit {white-space:pre;}
+html[lang="en"] .hero-field {flex-wrap:wrap;gap:0 .27em;line-height:1.23;}
+html[lang="en"] .metric .metric-value.word {font-size:clamp(16px,1.35vw,23px);line-height:1.17;}
+html[lang="en"] .metric-label {line-height:1.45;letter-spacing:0;}
+html[lang="en"] .pub-stats {column-gap:clamp(12px,1.8vw,28px);row-gap:12px;}
+html[lang="en"] .pub-stats>div {padding-inline:0;gap:7px;}
+html[lang="en"] .pub-stats>div>span {max-width:15ch;line-height:1.4;}
+html[lang="en"] .card-heading {align-items:baseline;}
+html[lang="en"] .card-heading h3 {text-align:left;font-family:var(--display);line-height:1.16;}
+html[lang="en"] .intro {line-height:1.4;letter-spacing:-.012em;}
+html[lang="en"] .edu-body h3,html[lang="en"] .honor h3,html[lang="en"] .project h3 {line-height:1.3;letter-spacing:-.012em;}
+html[lang="en"] .mentor-topics li {line-height:1.35;}
+html[lang="en"] .award-category {white-space:normal;}
+html[lang="en"] .keep-words {white-space:normal;}
+html[lang="en"] .rail .rail-characters i {font-style:normal;}
+html[lang="en"] .evidence-item .evidence-original {line-height:1.44;}
+@media(min-width:768px){
+  html[lang="en"] .project.row {grid-template-columns:clamp(95px,8.5vw,144px) minmax(0,1fr) minmax(95px,12ch);}
+  html[lang="en"] .project.row .tag {white-space:normal;text-align:right;line-height:1.4;}
+}
+@media(max-width:850px){
+  .mast .theme-caption {display:none;}
+  .mast .view-controls .theme-button {padding:4px 8px;}
+}
+@media(max-width:767px){
+  .mast-inner {display:flex;gap:8px;justify-content:flex-start;margin-inline:clamp(9px,2.75vw,18px);}
+  .mast-place {margin-left:auto;justify-self:auto;}
+  .mast-place summary {display:grid;place-items:center;min-width:32px;min-height:38px;}
+  .mast-place summary::after,.mast-place #mobile-chapter {display:none;}
+  .mast-place .menu-symbol {display:block;width:18px;height:18px;}
+  .mast-actions {gap:8px;}
+  .mast .view-controls .view-button {min-height:40px;min-width:40px;padding:4px 6px;}
+  .mast .view-controls .theme-button {padding-inline:5px;}
+  .mast .download {min-height:35px;padding-inline:9px;}
+  .mast .download .roll {display:none;}
+  .mast .download::before {content:"CV";position:static;inset:auto;display:inline;transform:none;color:inherit;background:none;font:600 12px/1 var(--sans);}
+  .mast .download .icon {width:14px;height:14px;}
+  .mast .contact-link {font-size:13px;min-height:38px;}
+  html[lang="en"] .rail .rail-characters {display:none;}
+  html[lang="en"] .hero-directions {column-gap:12px;}
+  html[lang="en"] .hero-directions a {font-size:12.5px;line-height:1.55;}
+  html[lang="en"] .identity .hero-field {font-size:clamp(23px,6.55vw,36px);margin-bottom:8px;}
+  html[lang="en"] .hero-feature {min-height:max(375px,calc(75svh - 97px));padding-bottom:clamp(30px,6svh,64px);}
+  html[lang="en"] .identity .discipline {font-size:12px;}
+  html[lang="en"] .project.row .tag {white-space:normal;}
+}
+@media(max-width:490px){
+  .mast .signature>.wordmark-name {display:none;}
+  .mast-inner,.mast-actions {gap:6px;}
+  .mast-actions .download {gap:4px;}
+  .dialog-bar .view-controls .theme-caption {display:none;}
+  .dialog-bar .view-controls .view-button {min-width:38px;min-height:38px;padding:3px 7px;}
+  html[lang="en"] .pub-stats {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px 12px;}
+  html[lang="en"] .paper .paper-rank .tags {flex-wrap:wrap;}
+  html[lang="en"] .mentor-topics li {font-size:20px;}
+}
+@media print {.view-controls {display:none!important;}}
+
+/* Daylight palette: dark blue ink, reflective paper, and a deeper yellow for type. */
+html[data-theme="light"] {
+  color-scheme:light;--bg:#e8efed;--text:#152e37;--body:#28444b;--muted:#425c63;--ice:#3c6271;
+  --highlight:#815500;--soft-gold:#76510a;--gold:#805b17;--line:#6d8b8d5c;--line-soft:#69858835;
+  --day-ink:#162f38;--day-sub:#38545c;--day-muted:#49616a;--day-teal:#235767;--day-glass:#fcfdf8bd;
+  background:var(--bg);
+}
+html[data-theme="light"] ::selection {color:#142e35;background:#f2d784;}
+html[data-theme="light"] :focus-visible {outline-color:#366877;}
+html[data-theme="light"] body {color:var(--body);}
+html[data-theme="light"] .film {opacity:.025;}
+html[data-theme="light"] :is(.chapter,#research,#projects,#evaluation,#honors,#conferences,#service) {background:transparent;}
+html[data-theme="light"] .mast {background:linear-gradient(#eff4f198,transparent);}
+html[data-theme="light"] .mast.scrolled {background:transparent;}
+html[data-theme="light"] .mast.scrolled::before {background:#edf3efd1;}
+html[data-theme="light"] .mast.scrolled::after {background:linear-gradient(#8fa6a318,transparent);}
+html[data-theme="light"] .signature .site-mark {filter:brightness(0) saturate(100%) invert(17%) sepia(26%) saturate(690%) hue-rotate(151deg);}
+html[data-theme="light"] :is(.signature,.signature>.wordmark-name,.contact-link,.mast-place summary) {color:var(--day-ink);}
+html[data-theme="light"] .mast-place nav {background:linear-gradient(145deg,rgba(249,252,246,.36),rgba(223,238,236,.55));border-color:#6a858b57;box-shadow:inset 0 1px 0 #ffffff70,0 14px 34px #2d494629;scrollbar-color:#54737b60 transparent;}
+html[data-theme="light"] .mast-place nav a {color:var(--day-ink);}
+html[data-theme="light"] .mast-place :is(small,nav small) {color:var(--day-muted);}
+html[data-theme="light"] .mast-place nav a:is(:hover,:focus-visible,[aria-current]),html[data-theme="light"] .mast-place summary:is(:hover,:focus-visible),html[data-theme="light"] .mast-place[open] summary {background:#73989d2b;color:#142f39;}
+html[data-theme="light"] .view-controls {background:#f8faf2ae;border-color:#506b745e;}
+html[data-theme="light"] .view-controls .view-button {color:var(--day-ink);}
+html[data-theme="light"] .view-controls .view-button:is(:hover,:focus-visible) {background:#77989f2a;}
+html[data-theme="light"] .download {background:#214751;border-color:#254954;color:#fffdf1;}
+html[data-theme="light"] .download:hover {background:#163842;}
+html[data-theme="light"] .download .roll {--roll-color:#fffdf1;color:#fffdf1;}
+html[data-theme="light"] .contact-link .roll {--roll-color:#1b4956;}
+html[data-theme="light"] .identity :is(.chinese-name,.latin-name,.surname,.hero-field) {color:var(--day-ink);text-shadow:none;}
+html[data-theme="light"] .hero-field>span {color:var(--day-teal);}
+html[data-theme="light"] .hero-field em {color:var(--soft-gold);}
+html[data-theme="light"] :is(.hero-directions a,.contact-line,.contact-line .icon,.scroll-cue,.copy-mail,.sheet-link) {color:var(--day-sub);text-shadow:none;}
+html[data-theme="light"] .hero-directions a:not(:last-child)::after {background:#69838a;}
+html[data-theme="light"] .sheet-link {text-decoration-color:#516f777d;}
+html[data-theme="light"] :is(.hero-directions a,.sheet-link,.paper-link,.foot-links a:not(.download)):is(:focus-visible,:hover) {color:#815500;text-decoration-color:currentColor;}
+html[data-theme="light"] .metric-panel .metric:nth-child(n) {background:linear-gradient(127deg,#fffff7e3,#e8f0ece0);border-color:#72929770;box-shadow:inset 0 1px 0 #ffffffaa,0 5px 16px #4c646611;}
+html[data-theme="light"] .metric-panel .metric:nth-child(n):is(:hover,:focus-visible,.selected) {background:linear-gradient(123deg,#fff9dcee,#f4e6b9ea);border-color:#9f7f388f;}
+html[data-theme="light"] .metric-panel .metric .metric-value {color:var(--day-ink);}
+html[data-theme="light"] .metric-panel :is(.metric[data-metric="0"],.metric[data-metric="1"]) .metric-value {color:var(--highlight);}
+html[data-theme="light"] .metric-panel .metric[data-metric="8"] .metric-value {color:var(--soft-gold);}
+html[data-theme="light"] :is(.metric-label,.tile-open,.metric-top small) {color:var(--day-sub);}
+html[data-theme="light"] .metric-sheet {background:linear-gradient(110deg,#f9efd6fa,#f6faf5fb 39%,#e6eeebfa);color:var(--day-ink);border-color:#a18b598a;}
+html[data-theme="light"] :is(.sheet-close,.sheet-kicker,.evidence-original,.evidence-meta,.evidence-note,.evidence-equation) {color:var(--day-sub);}
+html[data-theme="light"] :is(.evidence-lead,.evidence-item>strong) {color:var(--day-ink);}
+html[data-theme="light"] .sheet-evidence {scrollbar-color:#627e8590 transparent;}
+html[data-theme="light"] .sheet-evidence a {text-decoration-color:#54768170;}
+html[data-theme="light"] :is(.sheet-value,.evidence-if,.evidence-equation strong) {color:var(--highlight);}
+html[data-theme="light"] :is(.section-line,.english,.edu-body h3,.research-card h3,.row h3,.intro,.conclusion,.patents-heading h3,.evaluation-text h3,.honor.row h3,.reviewers h3,.mentor-topics li,.foot-links h2,.detail-article h2,.minor-title,.gallery-head h3,.footer-sign) {color:var(--day-ink);}
+html[data-theme="light"] :is(.chapter-heading .chapter-number,.section-line>span:first-child,.english .heading-end,.edu-years,.project-period,.honor.row time b,.mentor-count strong,.pub-stats>div strong,.footer-sign span) {color:var(--day-teal);}
+html[data-theme="light"] :is(.edu-body>p,.edu-body>i,.mentors,.card-copy p,.explore,.explore>span:last-child,.paper .authors,.talk-copy .authors,.authors,.patent-code b,.publication-source,.publication-source cite,.publication-source .volume,.paper .paper-year,.tags,.funding,.talk-dateline,.mentor-count p,.mentor-count>span,.journal cite,.foot-links,.copyright,.gallery-head p,.small-label,.support,.application-role,.honor time small,.detail-question,.contributions,.related-head,.method figcaption,.detail-article .lane) {color:var(--day-sub);}
+html[data-theme="light"] .edu-fill {background:linear-gradient(#557c88,#8ea9b1);}
+html[data-theme="light"] .edu-row:last-child .edu-fill {background:linear-gradient(#557c88,transparent);}
+html[data-theme="light"] .edu-station {background:#416b79;box-shadow:0 0 0 4px #56859418;}
+html[data-theme="light"] .school-mark {filter:brightness(0) saturate(100%) invert(25%) sepia(20%) saturate(650%) hue-rotate(145deg);}
+html[data-theme="light"] .research-card {background:linear-gradient(142deg,#fcfdf6d9,#e1ebe8bd);border-color:#78949871;}
+html[data-theme="light"] .research-card:is(:hover,:focus-visible) {border-color:#4e778395;}
+html[data-theme="light"] .card-id {color:#567781;}
+html[data-theme="light"] :is(.research-plate img,.diagram-sides img,.talk-art img,.city img) {filter:grayscale(1) invert(.94) sepia(.25) saturate(1.6) hue-rotate(138deg);mix-blend-mode:multiply;}
+html[data-theme="light"] .paper-mark {filter:brightness(0) saturate(100%) invert(23%) sepia(23%) saturate(800%) hue-rotate(144deg);}
+html[data-theme="light"] :is(.paper .entry-index b,.paper .factor,.entry-index b) {color:var(--day-teal);text-shadow:none;}
+html[data-theme="light"] .paper .factor.factor-featured,html[data-theme="light"] .paper .factor.factor-featured :is(small,.factor-value) {color:var(--highlight);}
+html[data-theme="light"] .authors strong,html[data-theme="light"] :is(.paper,.patent,.talk) .authors strong {color:var(--soft-gold);}
+html[data-theme="light"] :is(.tag,.rank,.tag.review,.tag.role-first,.tier-highest .rank,.tier-upper .rank) {color:#294d58;border-color:#75939875;background:#dce8e3ab;}
+html[data-theme="light"] :is(.paper-link,.edu-body>i) {color:var(--day-teal);}
+html[data-theme="light"] .paper .rank span {color:var(--day-teal);}
+html[data-theme="light"] .bars .lead,html[data-theme="light"] .legend span:first-child::before {background:#416d7d;}
+html[data-theme="light"] .bars .core,html[data-theme="light"] .legend span:nth-child(2)::before {background:#7b9191;}
+html[data-theme="light"] .bars .participant,html[data-theme="light"] .legend span:last-child::before {border-color:#5d757b;}
+html[data-theme="light"] :is(.legend,.timeline-years,.mentor-topics li::before) {color:var(--day-muted);}
+html[data-theme="light"] #evaluation .conclusion,html[data-theme="light"] #evaluation .application h3 {color:var(--day-ink);}
+html[data-theme="light"] #evaluation .application :is(.small-label,.award-category) {color:var(--day-teal);}
+html[data-theme="light"] :is(.talk-art>span) {color:#405d685c;}
+html[data-theme="light"] .city {background:linear-gradient(145deg,#e3ece9,#eff3ed);}
+html[data-theme="light"] .city-caption {background:linear-gradient(0deg,#eff3eff7,#ecf2edca);}
+html[data-theme="light"] .city-caption :is(b,span) {color:var(--day-ink);}
+html[data-theme="light"] .motion-toggle {color:var(--day-sub);background:#f4f8f0a3;border-color:#75939878;}
+html[data-theme="light"] .book-cover img {box-shadow:3px 7px 16px #4b6a652e;}
+html[data-theme="light"] .site-footer {background:linear-gradient(transparent,#e3ece8ba);}
+html[data-theme="light"] .research-dialog {color:var(--body);background:#eef3eeed;}
+html[data-theme="light"] .research-dialog::backdrop {background:#d3e1dc76;}
+html[data-theme="light"] :is(.dialog-bar,.detail-article) {background:#f1f5eee0;}
+html[data-theme="light"] .dialog-bar>span,html[data-theme="light"] .dialog-bar button {color:var(--day-ink);}
+html[data-theme="light"] :is(.method,.lane span,.lane b,.related-links a) {border-color:#79949b60;color:var(--day-sub);background:#e4eeea76;}
+html[data-theme="light"] :is(.readout,.readout b) {color:var(--day-muted);}
+html[data-theme="light"] :is(.rail .rail-label .stop-number,.paper-stop .stop-number,.rail .rail-characters) {color:#284a55;text-shadow:0 0 5px #ffffffbd;}
+html[data-theme="light"] .scroll-cue i {background:#688a94;}
+
+/* The bridge already provides a frosted background. Use translucent surfaces
+   for repeated cards so scrolling does not resample ten live backdrop filters. */
+.metric-panel .metric,.research-card,.view-controls {backdrop-filter:none;-webkit-backdrop-filter:none;}
+.mast.scrolled::before {backdrop-filter:none;-webkit-backdrop-filter:none;background:#101e27ed;}
+html[data-theme="light"] .mast.scrolled::before {background:#eff4f0ee;}
+.gallery:not(.in-view) .strip-inner {animation-play-state:paused;}
+html:not([lang="en"]) [data-en-only] {display:none;}
+

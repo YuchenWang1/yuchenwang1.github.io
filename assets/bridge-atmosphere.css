@@ -1,0 +1,54 @@
+/* Optics stay in the coordinate system of the photographed bridge. */
+#bridge-world .bridge-air {
+  position:absolute;display:block;max-width:none;pointer-events:none;overflow:hidden;
+  /* BAKED MASK */ --bridge-air-matte:url('data:image/webp;base64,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'); /* END BAKED MASK */
+  opacity:.95;mask-image:var(--bridge-air-matte);-webkit-mask-image:var(--bridge-air-matte);
+  mask-repeat:no-repeat;-webkit-mask-repeat:no-repeat;
+}
+#bridge-world.has-optical-field > .atmosphere {animation:none;opacity:.22}
+#bridge-world.has-optical-field > .lens-halo {opacity:.5}
+#bridge-world.has-optical-field > .world-shade::after {mask-image:radial-gradient(ellipse 62% 68% at 89% 12%,#0009 0%,#000b 36%,#000 82%)}
+.bridge-air .air-safe {
+  position:absolute;inset:0;overflow:hidden;
+  mask-image:linear-gradient(90deg,rgba(0,0,0,.32) 12%,rgba(0,0,0,.50) 27%,rgba(0,0,0,.84) 44%,#000 59%);
+  -webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,.32) 12%,rgba(0,0,0,.50) 27%,rgba(0,0,0,.84) 44%,#000 59%);
+}
+.bridge-air .air-anchor,.bridge-air .air-wind,.bridge-air .air-basis,.bridge-air .air-swivel,
+.bridge-air .air-opening,.bridge-air .air-arch,.bridge-air .air-back,.bridge-air .air-front {
+  position:absolute;left:0;top:0;width:0;height:0;transform-origin:0 0;
+}
+.bridge-air .air-anchor,.bridge-air .air-basis,.bridge-air .air-opening {transition:transform .64s cubic-bezier(.22,.57,.26,1)}
+.bridge-air .air-arch > i,.bridge-air .air-back > i,.bridge-air .air-front > i {
+  position:absolute;display:block;background-repeat:no-repeat;background-position:center;background-size:100% 100%;
+}
+/* BAKED BOUNDS */
+.bridge-air .air-arch > i {left:-597px;top:-151px;width:1194px;height:307px;background-image:url("art/bridge-air-arch.webp")}
+.bridge-air .air-back > i {left:-66px;top:-195px;width:662px;height:578px;background-image:url("art/bridge-air-back.webp")}
+.bridge-air .air-front > i {left:-80px;top:-372px;width:677px;height:458px;background-image:url("art/bridge-air-front.webp")}
+/* END BAKED BOUNDS */
+.bridge-air .air-wind {animation:air-drift 29s ease-in-out -3s infinite alternate both}
+.bridge-air .air-swivel {animation:air-swivel 23s ease-in-out -4s infinite alternate both}
+.bridge-air .air-arch {animation:air-bow 21s ease-in-out -9s infinite alternate both}
+.bridge-air .air-back {animation:air-far 16s ease-in-out -4s infinite alternate both}
+.bridge-air .air-front {animation:air-near 17s ease-in-out -4s infinite alternate both}
+@keyframes air-drift{
+  0%{transform:translate(1.6vw,-1.6vh)} 43%{transform:translate(-2.5vw,2.4vh)} 100%{transform:translate(3vw,-3.2vh)}
+}
+@keyframes air-swivel{0%{transform:rotate(-8deg)} 52%{transform:rotate(9deg)} 100%{transform:rotate(-13deg)}}
+@keyframes air-bow{0%{transform:translateY(-1px) skewY(-3deg) scaleY(.94);opacity:.86} 100%{transform:translateY(10px) skewY(3deg) scaleY(1.13);opacity:1}}
+@keyframes air-far{0%{transform:skewY(-4deg) scaleY(.8);opacity:.86} 100%{transform:skewY(5deg) scaleY(1.15);opacity:1}}
+@keyframes air-near{0%{transform:skewY(-3deg) scaleY(1.1);opacity:1} 100%{transform:skewY(3deg) scaleY(.8);opacity:.9}}
+#bridge-world.quiet .bridge-air *,#bridge-world .bridge-air.air-dormant * {animation-play-state:paused}
+@media(max-width:680px){
+  .bridge-air .air-safe{
+    mask-image:linear-gradient(90deg,rgba(0,0,0,.53) 9%,rgba(0,0,0,.78) 33%,#000 65%);
+    -webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,.53) 9%,rgba(0,0,0,.78) 33%,#000 65%);
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  #bridge-world .bridge-air{opacity:.76}
+  #bridge-world .bridge-air *{animation:none!important;transition:none!important}
+  #bridge-world .bridge-air .air-wind{transform:translate(1vw,-.6vh)}
+  #bridge-world .bridge-air .air-swivel{transform:rotate(6deg)}
+}
+@media print{#bridge-world .bridge-air{display:none}}

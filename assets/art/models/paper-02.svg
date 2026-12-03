@@ -1,0 +1,72 @@
+<svg id="still" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 156" width="320" height="156" role="img" aria-labelledby="t d">
+  <title id="t">知识图谱自监督图学习</title>
+  <desc id="d">对边和节点施加遮蔽，通过共享图编码器联合学习关系判别、关系生成与节点特征重建。</desc>
+  <g stroke-linecap="round" stroke-linejoin="round">
+  <path d="m18 56 15-17 22 8m-34 12 7 17 25 4 19-19m-18-11-3 24M34 40l-4 32" fill="none" stroke="#93aeb8" stroke-width="1"/>
+  <path d="m56 48 14 8m-35-16 14 31" fill="none" stroke="#93aeb8" stroke-width="1" stroke-dasharray="4 4"/>
+  <circle cx="16" cy="59" r="3.5" fill="none" stroke="#cfdee3" stroke-width="1.8"/>
+  <circle cx="34" cy="37" r="4.5" fill="#cfdee3" fill-opacity=".24" stroke="#cfdee3" stroke-width="1.8"/>
+  <circle cx="57" cy="47" r="4" fill="none" stroke="#cfdee3" stroke-width="1.8"/>
+  <circle cx="28" cy="78" r="4" fill="none" stroke="#cfdee3" stroke-width="1.8"/>
+  <circle cx="52" cy="80" r="4" fill="#cfdee3" fill-opacity=".24" stroke="#cfdee3" stroke-width="1.8"/>
+  <circle cx="74" cy="58" r="5.5" fill="none" stroke="#cfdee3" stroke-width="1.8" stroke-dasharray="3 3"/>
+  <text x="44" y="110" fill="#cfdee3" stroke="none" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8">节点与边遮蔽</text>
+  <path d="M83 62h23" fill="none" stroke="#93aeb8" stroke-width="1"/>
+  <path d="M106 62m-4 -3 4 3-4 3" fill="none" stroke="#93aeb8" stroke-width="1"/>
+  <path d="m108 70 27-13 29 13-29 14Z" fill="#cfdee3" fill-opacity="0.07" stroke="#cfdee3" stroke-width="2"/>
+  <path d="m108 62 27-13 29 13-29 14Z" fill="#cfdee3" fill-opacity="0.11" stroke="#cfdee3" stroke-width="2"/>
+  <path d="m108 54 27-13 29 13-29 14Z" fill="#cfdee3" fill-opacity="0.14" stroke="#cfdee3" stroke-width="2"/>
+  <path d="m119 54 16-6 17 6-17 8zm1 0 15 2 16-2" fill="none" stroke="#93aeb8" stroke-width="1"/>
+  <circle cx="135" cy="55" r="2.8" fill="#cfdee3" fill-opacity=".24" stroke="#cfdee3" stroke-width="1.8"/>
+  <text x="136" y="100" fill="#cfdee3" stroke="none" text-anchor="middle" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.6">GraphSAGE</text>
+  <path d="M165 63h12q7 0 7-7V35q0-5 6-5h15M184 63h21m-21 0v36q0 5 6 5h15" fill="none" stroke="#93aeb8" stroke-width="1"/>
+  <path d="M205 30m-4 -3 4 3-4 3" fill="none" stroke="#93aeb8" stroke-width="1"/>
+  <path d="M205 63m-4 -3 4 3-4 3" fill="none" stroke="#93aeb8" stroke-width="1"/>
+  <path d="M205 104m-4 -3 4 3-4 3" fill="none" stroke="#93aeb8" stroke-width="1"/>
+  <circle cx="216" cy="30" r="3.7" fill="none" stroke="#cfdee3" stroke-width="1.8"/>
+  <circle cx="240" cy="30" r="3.7" fill="none" stroke="#cfdee3" stroke-width="1.8"/>
+  <path d="M220 30h16" fill="none" stroke="#93aeb8" stroke-width="1"/>
+  <path d="m225 21 3 3 7-8" fill="none" stroke="#cfdee3" stroke-width="2"/>
+  <text x="256" y="34" fill="#cfdee3" stroke="none" text-anchor="start" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8">关系判别</text>
+  <circle cx="216" cy="64" r="3.7" fill="none" stroke="#cfdee3" stroke-width="1.8"/>
+  <circle cx="234" cy="54" r="3.7" fill="none" stroke="#cfdee3" stroke-width="1.8"/>
+  <circle cx="241" cy="73" r="3.7" fill="none" stroke="#cfdee3" stroke-width="1.8"/>
+  <path d="m219 62 11-6m6 2 4 11" fill="none" stroke="#93aeb8" stroke-width="1"/>
+  <path d="m220 66 16 6" fill="none" stroke="#cfdee3" stroke-width="2"/>
+  <text x="256" y="66" fill="#cfdee3" stroke="none" text-anchor="start" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8">关系生成</text>
+  <path d="m217 99 10-5 11 5v12l-11 5-10-5Z" fill="#cfdee3" fill-opacity="0.1" stroke="#cfdee3" stroke-width="2"/>
+  <path d="m218 100 9 5 10-5m-10 5v9" fill="none" stroke="#93aeb8" stroke-width="1"/>
+  <text x="256" y="109" fill="#cfdee3" stroke="none" text-anchor="start" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif" font-size="11.8">特征重建</text>
+  </g>
+<!-- Local motion: begin -->
+<style>
+.ink-trace,.ink-gleam{opacity:0}
+svg:target .ink-trace,svg:target .ink-gleam{display:none}
+@media (prefers-reduced-motion:no-preference){
+  .ink-trace,.ink-gleam{animation-duration:var(--ink-cycle);animation-iteration-count:infinite}
+  .ink-trace{animation-name:ink-pass;animation-timing-function:linear;stroke-dasharray:26 118}
+  .ink-gleam{animation-name:ink-light;animation-timing-function:ease-in-out}
+}
+@keyframes ink-pass{
+  0%{stroke-dashoffset:27;opacity:0}
+  7%{opacity:.75}
+  23%{opacity:.95}
+  41%{opacity:.68}
+  51%,100%{stroke-dashoffset:-103;opacity:0}
+}
+@keyframes ink-light{
+  0%,46%,100%{opacity:0}
+  13%{opacity:.52}
+  24%{opacity:.77}
+  35%{opacity:.46}
+}
+</style>
+<g aria-hidden="true" fill="none" stroke="#deecf0" stroke-width="3.55" stroke-linecap="round" stroke-linejoin="round" style="--ink-cycle:5.5s">
+  <path class="ink-trace" d="M83 62h23" pathLength="100" style="animation-delay:-5.50s"/>
+  <path class="ink-gleam" d="m108 54 27-13 29 13-29 14Z" pathLength="100" style="animation-delay:-5.00s"/>
+  <path class="ink-trace" d="M165 63h12q7 0 7-7V35q0-5 6-5h15" pathLength="100" style="animation-delay:-4.40s"/>
+  <path class="ink-trace" d="M184 63h21" pathLength="100" style="animation-delay:-3.85s"/>
+  <path class="ink-trace" d="M184 63v36q0 5 6 5h15" pathLength="100" style="animation-delay:-3.50s"/>
+  <path class="ink-gleam" d="m217 99 10-5 11 5v12l-11 5-10-5Z" pathLength="100" style="animation-delay:-3.05s"/>
+</g>
+<!-- Local motion: end --></svg>

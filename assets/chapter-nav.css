@@ -1,0 +1,73 @@
+/* A fixed column of stations. A hairline and a point have independent shutters. */
+.rail,.paper-axis {
+  --dot-tone:#aec3c6;--past-tone:#c0d1d0;--bar-tone:#91aeb9;--fill-tone:#f4f2e2;
+  --slot:clamp(23px,4.45svh,49px);--bar:calc(var(--slot) - 8px);--mark-x:11px;
+  position:fixed;top:50%;left:var(--rail-left);left:round(var(--rail-left),1px);z-index:7;
+  width:32px;height:auto;transform:translateY(-50%);
+}
+.paper-axis {--slot:clamp(16px,2.9svh,31px);--bar:calc(var(--slot) - 5px)}
+html[data-theme="light"] :is(.rail,.paper-axis) {
+  --dot-tone:#52747c;--past-tone:#3d626d;--bar-tone:#537985;--fill-tone:#bbd1d1;
+}
+.rail[inert],.paper-axis[inert] {pointer-events:none}
+.rail ol,.paper-stops {display:flex;flex-direction:column;position:relative;list-style:none;height:auto;margin:0;padding:0}
+.rail li {position:relative;inset:auto;width:100%;height:auto}
+.rail-stop,.paper-stop {
+  display:flex;align-items:center;position:relative;inset:auto;width:32px;min-width:0;
+  height:var(--slot);min-height:0;
+}
+:is(.rail-stop,.paper-stop)>.nav-dot {
+  display:block;position:absolute;left:calc(var(--mark-x) - 1.5px);top:50%;
+  margin-top:-2px;width:4px;height:4px;pointer-events:none;background:var(--dot-tone);
+  clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);
+  opacity:1;transition:opacity .14s ease-out .13s;
+}
+.rail li.read .nav-dot {background:var(--past-tone)}
+:is(.rail-stop,.paper-stop)[aria-current]>.nav-dot {opacity:0;transition:opacity .09s ease-in}
+:is(.rail-stop,.paper-stop)>.rail-bar {
+  display:block;position:absolute;left:var(--mark-x);top:50%;translate:0 -50%;
+  width:1px;height:var(--bar);pointer-events:none;overflow:hidden;
+  background:var(--bar-tone);clip-path:inset(0% 0% 100% 0%);
+}
+:is(.rail-stop,.paper-stop)[aria-current]>.rail-bar {clip-path:inset(0% 0% 0% 0%)}
+.rail-bar::after {
+  content:"";position:absolute;inset:0;background:var(--fill-tone);
+  transform:scaleY(var(--section-progress,0));transform-origin:top;
+}
+.rail .rail-label,.paper-stop>.stop-number {
+  position:absolute;left:calc(var(--mark-x) + 12px);pointer-events:none;
+}
+.rail .rail-label {
+  display:inline-flex;align-items:center;gap:6px;margin:0;opacity:1;visibility:visible;transform:none;
+  white-space:nowrap;color:#e7efef;line-height:1.25;
+}
+.rail .rail-characters {display:inline-flex;font:540 12px/1.3 var(--sans);text-shadow:0 1px 4px #07161b}
+.rail .rail-characters i {white-space:pre}
+.rail .rail-label .stop-number,.paper-stop .stop-number {
+  font:550 11px/1 var(--sans);color:#d7e6e7;font-variant-numeric:tabular-nums;letter-spacing:.055em;
+}
+:is(.rail,.paper-axis) :is(.stop-number,.rail-characters i) {
+  opacity:0;transform:translateX(-3px);font-style:normal;
+  transition:opacity .19s,transform .21s;transition-delay:var(--off,0s);
+}
+:is(.rail,.paper-axis) a.show-label :is(.stop-number,.rail-characters i) {
+  opacity:1;transform:none;transition-delay:var(--on,0s);
+}
+.rail-ready :is(.rail-stop,.paper-stop):not(.label-owner) :is(.stop-number,.rail-characters i) {
+  visibility:hidden;opacity:0;transition:none;
+}
+html:not(.rail-ready) .rail a:is(:hover,:focus-visible) :is(.stop-number,.rail-characters i) {opacity:1;transform:none}
+.rail-stop:focus-visible,.paper-stop:focus-visible {outline-offset:1px;border-radius:3px}
+@media(max-width:1100px) {
+  .rail .rail-characters {display:none}
+}
+@media(max-width:767px) {
+  .rail,.paper-axis {--mark-x:10px;width:26px}
+  .rail-stop,.paper-stop {width:26px}
+  .rail :is(.rail-label .stop-number),.paper-stop .stop-number {font-size:9px}
+  .rail .rail-label,.paper-stop>.stop-number {left:calc(var(--mark-x) + 6px)}
+}
+@media(prefers-reduced-motion:reduce) {
+  :is(.rail,.paper-axis) :is(a,.nav-dot,.stop-number,.rail-characters i) {transition:none}
+}
+@media print {.rail,.paper-axis {display:none!important}}

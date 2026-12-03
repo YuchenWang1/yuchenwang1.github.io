@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="still" viewBox="0 0 360 182" width="360" height="182" lang="en" role="img" aria-labelledby="title desc">
+  <title id="title">Bridge condition assessment with multiple sensors</title>
+  <desc id="desc">A deck camera records passing vehicles while sensors beneath the deck measure strain. Fusing these observations supports vehicle load identification and bridge condition assessment.</desc>
+  <defs>
+    <linearGradient id="beam" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#94aeb7" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#354a55" stop-opacity=".72"/>
+    </linearGradient>
+    <linearGradient id="view" x2="1" y2="1">
+      <stop stop-color="#bedfea" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#b2d9e6" stop-opacity=".035"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family:system-ui,&quot;PingFang SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif; font-size:15px; font-weight:520; fill:#d6e0e0; }
+    .small { font-size:14px; fill:#bdcdd0; }
+    .bright { fill:#d5e8ea; }
+    .fine { stroke:#859ba3; stroke-width:1; fill:none; }
+    .edge { stroke:#c2ced1; stroke-width:1.45; }
+    .light { stroke:#b6dce7; stroke-width:1.6; fill:none; }
+    .flow { fill:none; stroke:#e7f7f8; stroke-width:2; stroke-dasharray:9 91; stroke-dashoffset:100; }
+    .signal-echo {opacity:0;fill:none;stroke:#c1e2e6;stroke-width:2.5;stroke-dasharray:32 100;}
+    @media (prefers-reduced-motion:no-preference) {
+      .flow,.signal-echo {animation:signal 4.4s ease-in-out infinite;}
+      .inspection-truck {animation:deck-crossing 4.4s linear infinite;}
+      .camera-field {animation:exposure 4.4s ease-in-out infinite;}
+    }
+    @keyframes deck-crossing {
+      0%{transform:translateX(-48px);opacity:.15} 10%,85%{opacity:1}
+      100%{transform:translateX(52px);opacity:.12}
+    }
+    @keyframes exposure {0%,100%{opacity:.38} 38%,62%{opacity:1}}
+    @keyframes signal { 0%,13% { stroke-dashoffset:100;opacity:0 } 20%,58% {opacity:.84} 74%,100% {stroke-dashoffset:0;opacity:0} }
+    svg:target .flow,svg:target .signal-echo {display:none}
+    svg:target .inspection-truck,svg:target .camera-field {animation:none}
+  </style>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <!-- A camera's field of view and a vehicle on the deck. -->
+    <text class="small" x="9" y="18" style="font-size:13px">Deck video</text>
+    <path class="camera-field" d="M57 41 137 56 125 87Z" fill="url(#view)"/>
+    <path d="m57 41 78 15M57 41l69 46" class="fine" stroke-dasharray="2 4" opacity=".63"/>
+    <g stroke="#b7c6ca" stroke-width="1.5" fill="#21343d">
+      <path d="M15 89V50q0-5 5-5h9m-11 44V51q0-3 3-3h8"/>
+      <path d="m27 34 24 5-2 9-25-6z"/>
+      <path d="m27 32 26 5-1 3-27-6z" fill="#8dabb4"/>
+      <path d="m51 39 7 2-2 7-7-2z" fill="#385460"/>
+      <path d="m33 44-2 5-6-1" fill="none"/>
+    </g>
+    <!-- Bridge bearings, columns, deck and road markings. -->
+    <g class="edge" fill="url(#beam)">
+      <path d="M34 99h29l-3 9-6 4v30h-9v-30l-8-5z"/>
+      <path d="m49 111 8-5h4m-12 5v31m-10 3h19" class="fine"/>
+      <path d="M147 98h29l-3 9-6 4v30h-9v-30l-8-5z"/>
+      <path d="m162 111 9-6h3m-11 5v31m-11 4h20" class="fine"/>
+      <path d="m7 91 17-11h173l-17 11z" fill="#354953"/>
+      <path d="M7 91h173v9H7z"/>
+      <path d="m180 91 17-11v8l-17 12z" fill="#1f323c"/>
+      <path d="M12 96h163" class="fine"/>
+    </g>
+    <path d="M24 85h15m11 0h13m72 0h14m13 0h14" fill="none" stroke="#b0c0c4" stroke-width="1.2"/>
+    <g class="edge inspection-truck" fill="#253943">
+      <path d="M76 55h34v20H76z" fill="#58717b"/>
+      <path d="m76 55 6-4h34l-6 4m0 0 6-4v8" class="fine"/>
+      <path d="M109 60h11l9 10v6h-19z"/>
+      <path d="M113 63h6l5 6h-11z" stroke="#b6d6df" stroke-width="1" fill="#6d8994"/>
+      <path d="M73 75h56v3H73z" fill="#243039"/>
+      <circle cx="83" cy="78" r="4" fill="#17262e"/>
+      <circle cx="119" cy="78" r="4" fill="#17262e"/>
+      <path d="M80 69h24" class="fine"/>
+    </g>
+    <path d="M69 58v-7h9m51 6h6v8m0 10v8h-7" class="light" opacity=".77"/>
+    <!-- The gauge sits on the lower flange, with a lead to its waveform. -->
+    <rect x="111" y="96" width="17" height="8" rx="1.2" fill="#263e47" stroke="#b7dce4" stroke-width="1.4"/>
+    <path d="M114 102v-4h2v4h2v-4h2v4h2v-4h2" stroke="#b8dce6" stroke-width=".8" fill="none"/>
+    <path d="M125 105v10l-7 7" class="fine"/>
+    <path d="M79 135h13l4-2 4 2 4-6 5 12 7-18 5 14 5-5 4 3h12" class="light"/>
+    <path d="M79 135h13l4-2 4 2 4-6 5 12 7-18 5 14 5-5 4 3h12" class="signal-echo" pathLength="100"/>
+    <text class="small" x="110" y="163" text-anchor="middle" style="font-size:13px">Strain signal</text>
+    <!-- A single junction connects the sensing scene to its two reading outputs. -->
+    <path d="M186 65h10l12 16h11M181 121h14l12-21h12m0-19v19m0-10h26m-5-4 5 4-5 4" class="fine"/>
+    <path d="M187 65h9l12 16h11v9h26" pathLength="100" class="flow"/>
+    <circle cx="219" cy="90" r="2.8" fill="#b4d7df"/>
+    <text x="300" y="43" text-anchor="middle" class="bright" style="font-size:14px">Sensor fusion</text>
+    <path d="M252 54h95q3 0 3 3v67q0 3-3 3h-95q-3 0-3-3V57q0-3 3-3z" fill="#24373f" fill-opacity=".81" stroke="#9cadaf" stroke-width="1.35"/>
+    <path d="M255 90h88m-53 38-2 9m17-9 2 9m-26 1h33" class="fine"/>
+    <g class="light" stroke-width="1.25">
+      <path d="M257 72h3l2-5 3 10 3-8 2 3h2"/>
+      <path d="m258 108 4 4 8-9"/>
+    </g>
+    <text x="276" y="77" style="font-size:12px">Vehicle load</text>
+    <text x="276" y="114" style="font-size:12px">Condition</text>
+  </g>
+</svg>

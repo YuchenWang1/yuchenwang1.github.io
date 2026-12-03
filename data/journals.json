@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Automation in Construction",
+    "url": "https://www.sciencedirect.com/science/journal/09265805",
+    "cover": "assets/art/covers/automation-in-construction.webp",
+    "coverSource": "https://secure-ecsd.elsevier.com/covers/80/Tango2/largest/09265805.jpg",
+    "publisherPage": "https://shop.elsevier.com/journals/automation-in-construction/0926-5805"
+  },
+  {
+    "name": "Advanced Engineering Informatics",
+    "url": "https://www.sciencedirect.com/science/journal/14740346",
+    "cover": "assets/art/covers/advanced-engineering-informatics.webp",
+    "coverSource": "https://secure-ecsd.elsevier.com/covers/80/Tango2/largest/14740346.jpg",
+    "publisherPage": "https://shop.elsevier.com/journals/advanced-engineering-informatics/1474-0346"
+  },
+  {
+    "name": "Engineering Structures",
+    "url": "https://www.sciencedirect.com/science/journal/01410296",
+    "cover": "assets/art/covers/engineering-structures.webp",
+    "coverSource": "https://secure-ecsd.elsevier.com/covers/80/Tango2/largest/01410296.jpg",
+    "publisherPage": "https://shop.elsevier.com/journals/engineering-structures/0141-0296"
+  },
+  {
+    "name": "Engineering Applications of Artificial Intelligence",
+    "url": "https://www.sciencedirect.com/science/journal/09521976",
+    "cover": "assets/art/covers/engineering-applications-of-artificial-intelligence.webp",
+    "coverSource": "https://secure-ecsd.elsevier.com/covers/80/Tango2/largest/09521976.jpg",
+    "publisherPage": "https://shop.elsevier.com/journals/engineering-applications-of-artificial-intelligence/0952-1976"
+  },
+  {
+    "name": "Knowledge-Based Systems",
+    "url": "https://www.sciencedirect.com/science/journal/09507051",
+    "cover": "assets/art/covers/knowledge-based-systems.webp",
+    "coverSource": "https://secure-ecsd.elsevier.com/covers/80/Tango2/largest/09507051.jpg",
+    "publisherPage": "https://shop.elsevier.com/journals/knowledge-based-systems/0950-7051"
+  },
+  {
+    "name": "Applied Soft Computing",
+    "url": "https://www.sciencedirect.com/science/journal/15684946",
+    "cover": "assets/art/covers/applied-soft-computing.webp",
+    "coverSource": "https://secure-ecsd.elsevier.com/covers/80/Tango2/largest/15684946.jpg",
+    "publisherPage": "https://shop.elsevier.com/journals/applied-soft-computing/1568-4946"
+  }
+]
